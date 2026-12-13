@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Get Lightspeed | RapidPass</title>
-<meta name="description" content="Lightspeed: our done-for-you system, built to pass FTMO and other prop firm challenges and get payouts. One-time payment.">
+<title>Lightspeed | RapidPass</title>
+<meta name="description" content="Lightspeed: our done-for-you system, built to pass FTMO and other prop firm challenges and get payouts.">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--g:#2fc99a;--gt:#06130e;--bg:#0a0a0a;--card:#121212;--ink:#fafafa;--mut:#a3a3a3;--line:rgba(255,255,255,.09)}
@@ -58,34 +58,60 @@ footer{color:#6f6f6f;font-size:11.5px;text-align:center;padding:0 18px 40px;max-
 .sbar{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(10,10,10,.92);backdrop-filter:blur(12px);border-top:1px solid var(--line);display:none;align-items:center;gap:12px}
 .sbar .btn{flex:1;min-height:48px}.sbar .p{font:800 18px Montserrat}.sbar .p s{color:#6f6f6f;font-size:12px;display:block;font-weight:600}
 @media(max-width:860px){.wall{grid-template-columns:1fr 1fr}.sbar{display:flex}body{padding-bottom:84px}.hero{padding-top:18px}}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}.st{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}.st .n{width:34px;height:34px;border-radius:50%;background:rgba(47,201,154,.14);border:1px solid rgba(47,201,154,.45);color:var(--g);font:800 15px Montserrat;display:flex;align-items:center;justify-content:center;margin-bottom:12px}.st h3{font:700 16.5px/1.3 Montserrat;margin-bottom:4px}.st p{color:var(--mut);font-size:14px}
+.gbox{display:flex;gap:18px;align-items:center;margin-top:22px;background:linear-gradient(180deg,#141a17,#101010);border:1px solid rgba(47,201,154,.4);border-radius:22px;padding:22px}.gbox b{font:800 19px Montserrat;display:block;margin-bottom:4px}.gbox p{color:var(--mut);font-size:14.5px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:10px}.faq summary{font-weight:700;cursor:pointer;list-style:none}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";float:right;color:var(--g);font-weight:800}.faq details[open] summary:after{content:"–"}.faq p{color:var(--mut);font-size:14.5px;margin-top:8px}
+.scroll{display:inline-flex;margin-top:18px;color:var(--g);font:700 14px Montserrat}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}.gbox{align-items:flex-start}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+.firms{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.fm{font:800 14px Montserrat;letter-spacing:-.01em;padding:9px 14px;border-radius:12px;background:#151515;border:1px solid var(--line);color:#e9e9e9}.fm i{font-style:normal;color:var(--g)}
+.elig{text-align:left;max-width:560px;margin:22px auto 0;background:#101010;border:1px solid var(--line);border-radius:18px;padding:18px}.elig b{display:block;font-size:14.5px;margin-bottom:8px}.elig li{list-style:none;font-size:13.5px;color:#ddd;padding:5px 0;border-top:1px solid var(--line)}.elig li:first-of-type{border-top:0}.elig li:before{content:"✓";color:var(--g);font-weight:800;margin-right:8px}.elig p{color:var(--mut);font-size:12.5px;margin-top:10px}
 </style></head><body>
-<nav><div class="np"><a class="logo" href="/"><img src="logo.jpg" alt=""><span>Rapid<b>Pass</b></span><i>Lightspeed</i></a><a class="btn" href="https://buy.stripe.com/3cI28sfwc7wN7qo7AGao80n">Get Lightspeed →</a></div></nav>
+<nav><div class="np"><a class="logo" href="/"><img src="logo.jpg" alt=""><span>Rapid<b>Pass</b></span><i>Lightspeed</i></a><a class="btn gh" href="#how" style="padding:8px 14px;min-height:38px;font-size:13px">How it works</a></div></nav>
 <main class="w">
 <div class="hero">
- <div class="tags" style="justify-content:center"><span class="tag ok">⚡ LIGHTSPEED</span><span class="tag">ONE-TIME PAYMENT</span></div>
+ <div class="tags" style="justify-content:center"><span class="tag ok">⚡ LIGHTSPEED</span><span class="tag">FTMO + OTHER FIRMS</span></div>
  <h1>Pass your challenge.<br><span class="g">Get paid.</span></h1>
- <p class="lead">Our done-for-you system, built to pass FTMO and other prop firm challenges and get payouts.</p>
- <div class="buy">
-  <div class="price"><s>$1,500</s>$750</div><div class="one">One-time payment · lifetime access</div>
-  <a class="btn" href="https://buy.stripe.com/3cI28sfwc7wN7qo7AGao80n">Get Lightspeed now →</a>
-  <p class="small" style="margin-top:10px">Paying in crypto? Message us on Telegram and get 10% off.</p>
-  <div class="gu"><svg width="34" height="40" viewBox="0 0 24 28" style="flex:none;filter:drop-shadow(0 6px 14px rgba(47,201,154,.45))"><path d="M12 1 2 5v8c0 6.6 4.3 11.6 10 14 5.7-2.4 10-7.4 10-14V5z" fill="#2fc99a"/><path d="M7.5 14.2l3.2 3.2 6-6.4" fill="none" stroke="#06130e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Pass Guarantee</b><span>If Lightspeed breaches your challenge, you get a refund. <a href="/terms/" style="text-decoration:underline">Terms apply.</a></span></div></div>
- </div>
+ <p class="lead">Lightspeed is our done-for-you system, built to pass FTMO and other prop firm challenges and get payouts. It includes our prop firm passing system and our payout securing system.</p>
+ <div class="who" style="justify-content:center"><img src="mohammad_av.jpg" alt=""><div style="text-align:left"><b>Mohammad W. got paid $8,059.60</b><span>FTMO 200K · passed in under 2 weeks</span></div></div>
+ <div class="firms"><span class="fm">FTMO</span><span class="fm">FundedNext</span><span class="fm">FundingPips</span><span class="fm">Alpha Capital</span><span class="fm">The5ers</span></div><p class="small" style="text-align:center">Works on these firms. We're not affiliated with or endorsed by them.</p>
+ <a class="scroll" href="#how">See how it works ↓</a>
 </div>
-<section><div class="k">Proof</div><h2>Paid with Lightspeed.</h2><p class="sub">Real FTMO certificates from our Lightspeed clients.</p>
- <div class="wall"><img class="f" src="mohammad_cert_sm.jpg" alt="FTMO overall rewards: Mohammad, $8,059.60" width="640" height="640"><img src="cert_6294.jpg" alt="FTMO reward $6,294.83" width="480" height="480"><img src="cert_4816.jpg" alt="FTMO reward $4,816.00" width="480" height="480"><img src="cert_4198.jpg" alt="FTMO reward $4,198.40" width="480" height="480"></div>
- <div class="q" style="display:flex;gap:14px;align-items:center;margin-top:18px;padding:18px"><div class="who" style="flex:1"><img src="mohammad_av.jpg" alt=""><div><b>Mohammad W. · $8,059.60</b><span>Passed his FTMO 200K in under 2 weeks, then got paid in one month.</span></div></div><a class="btn gh" href="/mohammad/" style="white-space:nowrap;padding:10px 16px;min-height:44px;font-size:13.5px">His story →</a></div>
+<section id="how"><div class="k">How it works</div><h2>Set it up once.<br><span class="g">Lightspeed does the work.</span></h2>
+ <div class="steps">
+  <div class="st"><div class="n">1</div><h3>Get Lightspeed</h3><p>One-time payment. Lifetime access.</p></div>
+  <div class="st"><div class="n">2</div><h3>We set it up with you 1:1</h3><p>Our team connects it to your prop firm account with you.</p></div>
+  <div class="st"><div class="n">3</div><h3>It passes your challenge</h3><p>Our prop firm passing system trades your challenge for you.</p></div>
+  <div class="st"><div class="n">4</div><h3>It helps you get paid</h3><p>Our payout securing system trades your funded account to help you get payouts.</p></div>
+ </div>
+ <div class="gbox"><svg width="54" height="62" viewBox="0 0 24 28" style="flex:none;filter:drop-shadow(0 8px 18px rgba(47,201,154,.45))"><path d="M12 1 2 5v8c0 6.6 4.3 11.6 10 14 5.7-2.4 10-7.4 10-14V5z" fill="#2fc99a"/><path d="M7.5 14.2l3.2 3.2 6-6.4" fill="none" stroke="#06130e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Backed by our Pass Guarantee</b><p>If Lightspeed breaches your challenge, you get a refund. <a href="/terms/" style="text-decoration:underline">Terms apply.</a></p></div></div>
 </section>
-<section><div class="k">Lightspeed ⚡</div><h2>What you get</h2>
+<section id="proof"><div class="k">Proof</div><h2>Paid with Lightspeed.</h2><p class="sub">Real FTMO certificates from our Lightspeed clients.</p>
+ <div class="wall"><img class="f" src="mohammad_cert_sm.jpg" alt="FTMO overall rewards: Mohammad, $8,059.60" width="640" height="640"><img src="cert_6294.jpg" alt="FTMO reward $6,294.83" width="480" height="480"><img src="cert_4816.jpg" alt="FTMO reward $4,816.00" width="480" height="480"><img src="cert_4198.jpg" alt="FTMO reward $4,198.40" width="480" height="480"></div>
+ <div class="q" style="display:flex;gap:14px;align-items:center;margin-top:18px;padding:18px;flex-wrap:wrap"><div class="who" style="flex:1;min-width:220px"><img src="mohammad_av.jpg" alt=""><div><b>Mohammad W. · $8,059.60</b><span>Passed his FTMO 200K in under 2 weeks, then got paid in one month.</span></div></div><a class="btn gh" href="/mohammad/" style="white-space:nowrap;padding:10px 16px;min-height:44px;font-size:13.5px">See his story →</a></div>
+</section>
+<section id="get"><div class="k">What you get</div><h2>Everything included.</h2>
  <div class="inc">
-  <div class="box"><h3>Included</h3><ul><li>Our prop firm passing system</li><li>Our payout securing system</li><li>FTMO + other supported firms</li><li>Use it on unlimited accounts</li><li>Lifetime access + lifetime support</li><li>Our upcoming mobile app</li></ul></div>
+  <div class="box"><h3>Included</h3><ul><li>Our prop firm passing system</li><li>Our payout securing system</li><li>FTMO + other supported firms</li><li>Use it on unlimited accounts</li><li>Lifetime access + lifetime support</li><li>Our upcoming mobile app</li><li>Backed by our Pass Guarantee</li></ul></div>
   <div class="box"><h3>🎁 Free bonuses</h3><ul><li>Access to DWY Management</li><li>All future updates, free for life</li><li>Private Discord with 100+ traders</li></ul></div>
  </div>
 </section>
-<div class="cta"><h2>Get Lightspeed.<br><span class="g">One-time payment.</span></h2>
- <div class="price"><s>$1,500</s>$750</div><p>Lifetime access. No subscription.</p>
- <a class="btn" href="https://buy.stripe.com/3cI28sfwc7wN7qo7AGao80n">Get Lightspeed now →</a></div>
+<div class="cta" id="buy"><div class="k">Get started</div><h2>One payment.<br><span class="g">Lifetime access.</span></h2>
+ <div class="price"><s>$1,500</s>$750</div><p>One-time payment. No subscription.</p>
+ <a class="btn" href="https://buy.stripe.com/3cI28sfwc7wN7qo7AGao80n">Get Lightspeed now →</a>
+ <p class="small">Terms apply. Paying in crypto? Message us on Telegram and get 10% off.</p>
+ <div class="elig"><b>Eligible challenges: Lightspeed only works on these</b><ul>
+  <li>FTMO 2-Step</li><li>FundedNext Stellar 2-Step</li><li>FundingPips 2-Step Standard (5% daily loss version)</li><li>Alpha Capital Alpha Pro 10% and Alpha Swing</li><li>The5ers High Stakes (10% max loss / 5% daily loss version)</li></ul>
+  <p>Any other plan or version isn't supported. By buying, you confirm your challenge is on this list and you agree to our <a href="/terms/" style="text-decoration:underline">Terms of Service</a>. Not sure yours qualifies? <a href="https://t.me/m/2w9Om65SYzM0" style="color:var(--g);font-weight:700">Message us before you buy →</a></p></div></div>
+<section class="faq" style="padding-top:0"><div class="k">Questions</div><h2>Before you get started</h2>
+ <details><summary>Which prop firms does it work on?</summary><p>FTMO, FundedNext, FundingPips, Alpha Capital and The5ers, on the eligible challenges listed above. Message us on Telegram and we'll confirm yours before you buy.</p></details>
+ <details><summary>Do I need to trade myself?</summary><p>No. Once it's set up, Lightspeed trades your account. Don't trade on the account yourself while it's running.</p></details>
+ <details><summary>How does setup work?</summary><p>After you pay, our team sets it up with you 1:1 and connects it to your account.</p></details>
+ <details><summary>What's the Pass Guarantee?</summary><p>If Lightspeed breaches your challenge, you get a refund. Conditions apply, see our <a href="/terms/" style="text-decoration:underline">Terms of Service</a>.</p></details>
+ <details><summary>Is it a subscription?</summary><p>No. It's a one-time payment for lifetime access, lifetime support and all future updates.</p></details>
+ <p style="margin:18px 0 0;text-align:center"><a href="https://t.me/m/2w9Om65SYzM0" style="color:var(--g);font-weight:700">Still got questions? Message us on Telegram →</a></p>
+</section>
+<div style="height:40px"></div>
 </main>
-<div class="sbar"><div class="p"><s>$1,500</s>$750</div><a class="btn" href="https://buy.stripe.com/3cI28sfwc7wN7qo7AGao80n">Get Lightspeed →</a></div>
 <footer>Trading involves risk, and most retail traders lose money; past results don't guarantee future results. Lightspeed does not guarantee a pass, profit or payout. Guarantees apply as set out in our <a href="/terms/" style="text-decoration:underline">Terms of Service</a>. Shared with the clients' permission.<br>© 2026 RapidPass</footer>
 </body></html>
