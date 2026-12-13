@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RapidPass welcome and setup draft</title>
+<title>Welcome to Lightspeed | RapidPass</title>
 <meta name="robots" content="noindex">
 <meta name="robots" content="noindex,nofollow">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -29,7 +29,7 @@ a{color:inherit}
 .ring i{position:absolute;inset:0;border-radius:50%;border:2px solid transparent;border-top-color:var(--g);animation:spin 1.4s linear infinite}
 .ring i:nth-child(2){inset:14px;border-top-color:transparent;border-right-color:rgba(47,201,154,.6);animation-duration:2.1s;animation-direction:reverse}
 .ring i:nth-child(3){inset:28px;border-top-color:rgba(47,201,154,.35);animation-duration:3s}
-.ring b{font:800 34px Montserrat;color:var(--g);text-shadow:0 0 24px rgba(47,201,154,.7)}
+.ring .lsl{width:96px;height:96px;border-radius:50%;box-shadow:0 0 30px rgba(47,201,154,.55)}.ring b{font:800 34px Montserrat;color:var(--g);text-shadow:0 0 24px rgba(47,201,154,.7)}
 @keyframes spin{to{transform:rotate(360deg)}}
 .boot{font:600 14px/1.9 ui-monospace,Menlo,Consolas,monospace;color:var(--mut);min-height:5.7em}
 .boot span{color:var(--g)}
@@ -40,7 +40,7 @@ a{color:inherit}
 <div id="intro" aria-hidden="true">
  <div class="door l"></div><div class="door r"></div>
  <div class="core">
-  <div class="ring"><i></i><i></i><i></i><b>⚡</b></div>
+  <div class="ring"><i></i><i></i><i></i><img class="lsl" src="ls_logo.jpg" alt="Lightspeed"></div>
   <div class="boot" id="boot"></div>
   <div class="bar"><div id="bar"></div></div>
   <button class="skip" id="skip" type="button">Skip</button>
@@ -57,7 +57,7 @@ body.in main{opacity:1;transform:none}
 .hero p{color:var(--mut);font-size:18px;max-width:620px}
 </style>
 <main>
-<div class="top"><img src="logo.png" alt=""><span>Rapid<b>Pass</b></span></div>
+<div class="top"><img src="ls_logo.jpg" alt=""><span>Light<b>speed</b></span></div>
 <section class="hero">
  <div class="badge">Payment confirmed · Access granted</div>
  <h1>Welcome to <span id="prod">Lightspeed</span>.</h1>
