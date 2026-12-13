@@ -1,117 +1,90 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lightspeed | RapidPass</title>
-<meta name="description" content="Lightspeed: our done-for-you system, built to pass FTMO and other prop firm challenges and get payouts.">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{--g:#2fc99a;--gt:#06130e;--bg:#0a0a0a;--card:#121212;--ink:#fafafa;--mut:#a3a3a3;--line:rgba(255,255,255,.09)}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}html,body{overflow-x:clip}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-body:before{content:"";position:fixed;inset:0 0 auto;height:520px;background:radial-gradient(620px 300px at 50% -60px,rgba(47,201,154,.18),transparent 70%);pointer-events:none;z-index:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:86px}
 a{color:inherit;text-decoration:none}img{display:block;max-width:100%;height:auto}
-.w{max-width:1080px;margin:0 auto;padding:0 18px;position:relative;z-index:1}.g{color:var(--g)}
-nav{position:sticky;top:10px;z-index:20;max-width:1080px;margin:10px auto 0;padding:0 18px}
-.np{display:flex;align-items:center;justify-content:space-between;border-radius:999px;padding:7px 7px 7px 16px;background:rgba(18,18,18,.78);backdrop-filter:blur(14px);border:1px solid var(--line)}
-.logo{display:flex;align-items:center;gap:8px;font:800 16px Montserrat;letter-spacing:-.03em}.logo img{width:26px;height:26px;border-radius:7px}.logo b{color:var(--g)}.logo i{font:600 13px Montserrat;color:var(--mut);font-style:normal;border-left:1px solid var(--line);padding-left:10px;margin-left:4px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--g);color:var(--gt);font:700 15px Montserrat;padding:14px 24px;border-radius:999px;min-height:50px;box-shadow:0 12px 34px -12px rgba(47,201,154,.8)}
-.btn.gh{background:rgba(255,255,255,.04);color:var(--ink);border:1px solid rgba(47,201,154,.45);box-shadow:none}
-.np .btn{padding:8px 14px;min-height:38px;font-size:13px}
-.top{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start;padding:26px 0 10px}
-.back{color:var(--mut);font:600 13px Montserrat}
-.tags{display:flex;gap:6px;margin:14px 0 12px}.tag{font:700 11.5px Montserrat;letter-spacing:.08em;padding:5px 10px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04)}.tag.ok{color:var(--g);border-color:rgba(47,201,154,.45);background:rgba(47,201,154,.08)}
-h1{font:800 clamp(32px,6.4vw,54px)/1.04 Montserrat;letter-spacing:-.04em}
-.lead{color:var(--mut);font-size:15.5px;margin:12px 0 14px;max-width:520px}
-.who{display:flex;align-items:center;gap:11px}.who img{width:42px;height:42px;border-radius:50%;border:2px solid var(--g);object-fit:cover}.who b{display:block;font-size:15px}.who span{color:var(--mut);font-size:12.5px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:16px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
-.s{padding:11px 12px;border-right:1px solid var(--line)}.s:last-child{border-right:0}.s small{display:block;color:var(--mut);font:700 10.5px Montserrat;letter-spacing:.1em;text-transform:uppercase}.s b{font:700 15px/1.3 Montserrat}
-.proof{background:linear-gradient(180deg,#141a17,#101010);border:1px solid rgba(47,201,154,.35);border-radius:22px;padding:12px;box-shadow:0 30px 70px -40px rgba(47,201,154,.6)}
-.proof .cert{border-radius:14px;overflow:hidden}
-.proof .cap{display:flex;gap:8px;align-items:flex-start;color:var(--g);font:600 12.5px/1.45 Montserrat;padding:10px 4px 10px}
-.proof .btn{width:100%}
-section{padding:54px 0 10px}
-.k{color:var(--g);font:700 12px Montserrat;letter-spacing:.16em;text-transform:uppercase}
-h2{font:800 clamp(26px,4.4vw,38px)/1.12 Montserrat;letter-spacing:-.035em;margin:8px 0 6px}.sub{color:var(--mut);font-size:15px}
-.flow{display:grid;grid-template-columns:1fr 320px;gap:36px;margin-top:24px;align-items:start}
-.tl{position:relative;padding-left:30px}.tl:before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--g),rgba(47,201,154,.15))}
-.e{position:relative;padding:0 0 22px}.e:before{content:"";position:absolute;left:-25px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--g)}
-.e.last:before{background:var(--g);box-shadow:0 0 0 5px rgba(47,201,154,.2)}
-.e small{color:var(--g);font:700 11.5px Montserrat;letter-spacing:.1em;text-transform:uppercase}.e h3{font:700 17px/1.3 Montserrat;margin:3px 0 3px}.e p{color:var(--mut);font-size:14.5px}
-.msg{margin-top:9px;display:inline-block;background:#1c1c1c;border:1px solid var(--line);border-radius:14px 14px 14px 4px;padding:8px 12px;font-size:14.5px;color:#eee}
-.msg.us{background:rgba(47,201,154,.12);border-color:rgba(47,201,154,.3);border-radius:14px 14px 4px 14px}
-.phone{border-radius:40px;padding:9px;background:#1a1a1a;border:1px solid #2a2a2a;box-shadow:0 40px 90px -40px rgba(47,201,154,.5);position:sticky;top:80px}.phone img{border-radius:32px}
-.q{margin:40px 0 0;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
-.q blockquote{font:700 clamp(19px,2.6vw,24px)/1.35 Montserrat;letter-spacing:-.02em;margin:0 0 14px}
-.cta{margin:54px 0 60px;text-align:center;background:radial-gradient(500px 200px at 50% 0%,rgba(47,201,154,.18),transparent 70%),#0f1311;border:1px solid rgba(47,201,154,.35);border-radius:26px;padding:42px 20px}
-.cta h2{margin:6px 0 8px}.cta p{color:var(--mut);margin-bottom:22px}
-footer{color:#6f6f6f;font-size:11.5px;text-align:center;padding:0 18px 40px;max-width:720px;margin:0 auto}
-.pic{border-radius:22px;overflow:hidden;border:1px solid rgba(47,201,154,.35);box-shadow:0 40px 90px -40px rgba(47,201,154,.5);position:sticky;top:80px}.pic img{width:100%}.pic .cap{padding:10px 14px;color:var(--mut);font-size:12.5px;background:#111}
-.inc{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}.box h3{font:800 17px Montserrat;margin-bottom:10px}.box li{list-style:none;padding:7px 0;border-top:1px solid var(--line);font-size:15px}.box li:first-of-type{border-top:0}.box li:before{content:"✓";color:var(--g);font-weight:800;margin-right:10px}
-.price{font:800 clamp(34px,6vw,48px) Montserrat;letter-spacing:-.03em;margin:4px 0 2px}.price s{color:#6f6f6f;font-size:.55em;margin-right:10px}.small{color:var(--mut);font-size:13px;margin-top:12px}
-@media(max-width:860px){.pic{position:static}.inc{grid-template-columns:1fr}.top{grid-template-columns:1fr;gap:16px;padding-top:16px}.flow{grid-template-columns:1fr}.phone{position:static;max-width:300px;margin:0 auto}
- .stats{grid-template-columns:1fr 1fr}.s:nth-child(2){border-right:0}.s:nth-child(-n+2){border-bottom:1px solid var(--line)}
- .proof{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:center;padding:10px}.proof .cap{padding:0 0 8px;font-size:12px}.proof .btn{min-height:44px;font-size:13.5px;padding:10px 12px}
- h1{font-size:34px}.logo i{display:none}.np .btn{white-space:nowrap}.lead{font-size:15px;margin:10px 0 12px}.tags{margin:10px 0 10px}}
-.hero{text-align:center;padding:34px 0 10px}.hero h1{margin:10px 0 8px}.hero .lead{margin:0 auto 18px}
-.buy{max-width:460px;margin:0 auto;background:linear-gradient(180deg,#141a17,#101010);border:1px solid rgba(47,201,154,.4);border-radius:24px;padding:22px 20px;box-shadow:0 30px 70px -40px rgba(47,201,154,.7)}
-.buy .btn{width:100%;font-size:17px;min-height:58px}.buy .price{margin:0 0 4px}.buy .one{color:var(--mut);font-size:14px;margin-bottom:16px}
-.gu{display:flex;gap:12px;align-items:center;text-align:left;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}.gu b{font-size:14px;display:block}.gu span{color:var(--mut);font-size:12.5px}
-.wall{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}.wall img{border-radius:14px;border:1px solid var(--line)}.wall .f{outline:2px solid var(--g);outline-offset:2px}
-.sbar{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(10,10,10,.92);backdrop-filter:blur(12px);border-top:1px solid var(--line);display:none;align-items:center;gap:12px}
-.sbar .btn{flex:1;min-height:48px}.sbar .p{font:800 18px Montserrat}.sbar .p s{color:#6f6f6f;font-size:12px;display:block;font-weight:600}
-@media(max-width:860px){.wall{grid-template-columns:1fr 1fr}.sbar{display:flex}body{padding-bottom:84px}.hero{padding-top:18px}}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}.st{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}.st .n{width:34px;height:34px;border-radius:50%;background:rgba(47,201,154,.14);border:1px solid rgba(47,201,154,.45);color:var(--g);font:800 15px Montserrat;display:flex;align-items:center;justify-content:center;margin-bottom:12px}.st h3{font:700 16.5px/1.3 Montserrat;margin-bottom:4px}.st p{color:var(--mut);font-size:14px}
-.gbox{display:flex;gap:18px;align-items:center;margin-top:22px;background:linear-gradient(180deg,#141a17,#101010);border:1px solid rgba(47,201,154,.4);border-radius:22px;padding:22px}.gbox b{font:800 19px Montserrat;display:block;margin-bottom:4px}.gbox p{color:var(--mut);font-size:14.5px}
-.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:10px}.faq summary{font-weight:700;cursor:pointer;list-style:none}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";float:right;color:var(--g);font-weight:800}.faq details[open] summary:after{content:"–"}.faq p{color:var(--mut);font-size:14.5px;margin-top:8px}
-.scroll{display:inline-flex;margin-top:18px;color:var(--g);font:700 14px Montserrat}
-@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}.gbox{align-items:flex-start}}
+.w{max-width:1080px;margin:0 auto;padding:0 18px;position:relative}.g{color:var(--g)}
+.ban{position:relative;overflow:hidden;background:linear-gradient(90deg,#0d7a5c,#2fc99a,#b7ffe6,#2fc99a,#0d7a5c);background-size:300% 100%;animation:bg 6s linear infinite;color:#03130d;text-align:center;font:800 13.5px Montserrat;padding:9px 12px;letter-spacing:.01em}
+.ban:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.75) 50%,transparent 70%);transform:translateX(-100%);animation:sh 2.6s ease-in-out infinite}
+.ban s{opacity:.6}@keyframes bg{to{background-position:300% 0}}@keyframes sh{to{transform:translateX(100%)}}
+nav{position:sticky;top:0;z-index:40;background:rgba(10,10,10,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.np{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:9px 18px}
+.logo{display:flex;align-items:center;gap:8px;font:800 16px Montserrat;letter-spacing:-.03em}.logo img{width:26px;height:26px;border-radius:7px}.logo b{color:var(--g)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--g);color:var(--gt);font:800 15px Montserrat;padding:14px 24px;border-radius:999px;min-height:50px;box-shadow:0 12px 34px -12px rgba(47,201,154,.9);position:relative;overflow:hidden}
+.btn:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-100%);animation:sh 3.2s ease-in-out infinite}
+.np .btn{padding:8px 16px;min-height:38px;font-size:13.5px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;padding:34px 0 18px}
+h1{font:900 clamp(34px,6.2vw,56px)/1.02 Montserrat;letter-spacing:-.045em}
+.lead{color:var(--mut);font-size:16px;margin:12px 0 20px;max-width:480px}
+.vis{position:relative;border-radius:24px;overflow:hidden;border:1px solid rgba(47,201,154,.4);box-shadow:0 40px 90px -40px rgba(47,201,154,.7)}
+.vis .badge{position:absolute;left:14px;bottom:14px;right:14px;display:flex;align-items:center;gap:12px;background:rgba(10,10,10,.78);backdrop-filter:blur(10px);border:1px solid rgba(47,201,154,.4);border-radius:16px;padding:10px 12px}
+.vis .badge img{width:40px;height:40px;border-radius:50%;border:2px solid var(--g)}.vis .badge b{display:block;font-size:14px}.vis .badge span{color:var(--mut);font-size:12px}.vis .badge .amt{margin-left:auto;font:900 20px Montserrat;color:var(--g)}
+.firms{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px}.firms small{color:var(--mut);font:700 11px Montserrat;letter-spacing:.12em;text-transform:uppercase;margin-right:4px}.fm{font:800 13px Montserrat;padding:7px 12px;border-radius:10px;background:#151515;border:1px solid var(--line);color:#e9e9e9}
+.mq{overflow:hidden;margin-top:14px;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}.tr{display:flex;gap:12px;width:max-content;animation:mq 60s linear infinite}.mq.rev .tr{animation-direction:reverse;animation-duration:70s}
+.tr img{height:190px;width:auto;border-radius:14px;border:1px solid var(--line)}@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:56px 0 6px}.k{color:var(--g);font:800 12px Montserrat;letter-spacing:.16em;text-transform:uppercase}
+h2{font:900 clamp(27px,4.4vw,40px)/1.08 Montserrat;letter-spacing:-.04em;margin:8px 0 6px}.sub{color:var(--mut);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}.st{background:linear-gradient(180deg,#151515,#101010);border:1px solid var(--line);border-radius:20px;padding:20px}.st .n{width:38px;height:38px;border-radius:12px;background:var(--g);color:var(--gt);font:900 17px Montserrat;display:flex;align-items:center;justify-content:center;margin-bottom:12px;box-shadow:0 10px 24px -10px rgba(47,201,154,.9)}.st h3{font:800 16.5px/1.3 Montserrat;margin-bottom:4px}.st p{color:var(--mut);font-size:14px}
+.gbox{display:flex;gap:16px;align-items:center;margin-top:18px;background:linear-gradient(180deg,#132019,#0f1210);border:1px solid rgba(47,201,154,.45);border-radius:20px;padding:20px}.gbox b{font:800 18px Montserrat;display:block}.gbox p{color:var(--mut);font-size:14px}
+.inc{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}.box h3{font:800 17px Montserrat;margin-bottom:10px}.box li{list-style:none;padding:7px 0;border-top:1px solid var(--line);font-size:15px}.box li:first-of-type{border-top:0}.box li:before{content:"✓";color:var(--g);font-weight:900;margin-right:10px}
+.cta{margin:56px 0 30px;text-align:center;background:radial-gradient(500px 220px at 50% 0%,rgba(47,201,154,.25),transparent 70%),#0f1311;border:1px solid rgba(47,201,154,.45);border-radius:26px;padding:40px 20px}
+.price{font:900 clamp(40px,7vw,56px) Montserrat;letter-spacing:-.03em;margin:8px 0 2px}.price s{color:#6f6f6f;font-size:.5em;margin-right:10px}
+.tag{display:inline-block;background:rgba(47,201,154,.14);color:var(--g);border:1px solid rgba(47,201,154,.45);font:800 12px Montserrat;letter-spacing:.06em;padding:5px 12px;border-radius:999px}
+.fine{color:#7c7c7c;font-size:11.5px;line-height:1.5;max-width:520px;margin:14px auto 0}.fine a{text-decoration:underline}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:10px}.faq summary{font-weight:800;cursor:pointer;list-style:none}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";float:right;color:var(--g);font-weight:900}.faq details[open] summary:after{content:"–"}.faq p{color:var(--mut);font-size:14.5px;margin-top:8px}
+.sbar{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(10,10,10,.94);backdrop-filter:blur(12px);border-top:1px solid rgba(47,201,154,.3)}.sbar .in{max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:14px}.sbar .btn{flex:1;max-width:420px;margin-left:auto;min-height:52px}.sbar .p{font:900 20px Montserrat;line-height:1.1}.sbar .p s{color:#6f6f6f;font-size:12px;display:block;font-weight:700}.sbar .p em{font-style:normal;color:var(--g);font-size:11px;font-weight:800;display:block;letter-spacing:.04em}
+footer{color:#6f6f6f;font-size:11.5px;text-align:center;padding:10px 18px 30px;max-width:720px;margin:0 auto}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:20px;padding-top:20px}.steps{grid-template-columns:1fr 1fr}.inc{grid-template-columns:1fr}.tr img{height:150px}h1{font-size:38px}.sbar .btn{max-width:none}}
 @media(max-width:480px){.steps{grid-template-columns:1fr}}
-.firms{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}.fm{font:800 14px Montserrat;letter-spacing:-.01em;padding:9px 14px;border-radius:12px;background:#151515;border:1px solid var(--line);color:#e9e9e9}.fm i{font-style:normal;color:var(--g)}
-.elig{text-align:left;max-width:560px;margin:22px auto 0;background:#101010;border:1px solid var(--line);border-radius:18px;padding:18px}.elig b{display:block;font-size:14.5px;margin-bottom:8px}.elig li{list-style:none;font-size:13.5px;color:#ddd;padding:5px 0;border-top:1px solid var(--line)}.elig li:first-of-type{border-top:0}.elig li:before{content:"✓";color:var(--g);font-weight:800;margin-right:8px}.elig p{color:var(--mut);font-size:12.5px;margin-top:10px}
 </style></head><body>
-<nav><div class="np"><a class="logo" href="/"><img src="logo.jpg" alt=""><span>Rapid<b>Pass</b></span><i>Lightspeed</i></a><a class="btn gh" href="#how" style="padding:8px 14px;min-height:38px;font-size:13px">How it works</a></div></nav>
+<div class="ban">🔥 LIMITED-TIME DISCOUNT: <s>$1,500</s> $750</div>
+<nav><div class="np"><a class="logo" href="/"><img src="logo.jpg" alt=""><span>Rapid<b>Pass</b></span></a><a class="btn" href="https://buy.stripe.com/3cI28sfwc7wN7qo7AGao80n">Get Lightspeed →</a></div></nav>
 <main class="w">
 <div class="hero">
- <div class="tags" style="justify-content:center"><span class="tag ok">⚡ LIGHTSPEED</span><span class="tag">FTMO + OTHER FIRMS</span></div>
- <h1>Pass your challenge.<br><span class="g">Get paid.</span></h1>
- <p class="lead">Lightspeed is our done-for-you system, built to pass FTMO and other prop firm challenges and get payouts. It includes our prop firm passing system and our payout securing system.</p>
- <div class="who" style="justify-content:center"><img src="mohammad_av.jpg" alt=""><div style="text-align:left"><b>Mohammad W. got paid $8,059.60</b><span>FTMO 200K · passed in under 2 weeks</span></div></div>
- <div class="firms"><span class="fm">FTMO</span><span class="fm">FundedNext</span><span class="fm">FundingPips</span><span class="fm">Alpha Capital</span><span class="fm">The5ers</span></div><p class="small" style="text-align:center">Works on these firms. We're not affiliated with or endorsed by them.</p>
- <a class="scroll" href="#how">See how it works ↓</a>
+ <div>
+  <h1>Pass your challenge.<br><span class="g">Get paid.</span></h1>
+  <p class="lead">Lightspeed is our done-for-you system: our prop firm passing system plus our payout securing system.</p>
+  <a class="btn" href="https://buy.stripe.com/3cI28sfwc7wN7qo7AGao80n">Get Lightspeed →</a>
+  <div class="firms"><small>Works on</small><span class="fm">FTMO</span><span class="fm">FundedNext</span><span class="fm">FundingPips</span><span class="fm">Alpha Capital</span><span class="fm">The5ers</span></div>
+ </div>
+ <div class="vis"><img src="mohammad_lambo.jpg" alt="Mohammad, Lightspeed client" width="900" height="562"><div class="badge"><img src="mohammad_av.jpg" alt=""><div><b>Mohammad W.</b><span>FTMO 200K · paid in 1 month</span></div><div class="amt">$8,059.60</div></div></div>
 </div>
+</main>
+<section style="padding-top:26px"><div class="w"><div class="k">Real results</div><h2>Passed. <span class="g">Then paid.</span></h2><p class="sub">Certificates and messages from traders running our system.</p></div>
+ <div class="mq "><div class="tr"><img src="p00.jpg" alt="Lightspeed client result" loading="lazy"><img src="p01.jpg" alt="Lightspeed client result" loading="lazy"><img src="p02.jpg" alt="Lightspeed client result" loading="lazy"><img src="p03.jpg" alt="Lightspeed client result" loading="lazy"><img src="p04.jpg" alt="Lightspeed client result" loading="lazy"><img src="p05.jpg" alt="Lightspeed client result" loading="lazy"><img src="p06.jpg" alt="Lightspeed client result" loading="lazy"><img src="p07.jpg" alt="Lightspeed client result" loading="lazy"><img src="p08.jpg" alt="Lightspeed client result" loading="lazy"><img src="p12.jpg" alt="Lightspeed client result" loading="lazy"><img src="p00.jpg" alt="Lightspeed client result" loading="lazy"><img src="p01.jpg" alt="Lightspeed client result" loading="lazy"><img src="p02.jpg" alt="Lightspeed client result" loading="lazy"><img src="p03.jpg" alt="Lightspeed client result" loading="lazy"><img src="p04.jpg" alt="Lightspeed client result" loading="lazy"><img src="p05.jpg" alt="Lightspeed client result" loading="lazy"><img src="p06.jpg" alt="Lightspeed client result" loading="lazy"><img src="p07.jpg" alt="Lightspeed client result" loading="lazy"><img src="p08.jpg" alt="Lightspeed client result" loading="lazy"><img src="p12.jpg" alt="Lightspeed client result" loading="lazy"></div></div><div class="mq rev"><div class="tr"><img src="p13.jpg" alt="Lightspeed client result" loading="lazy"><img src="p09.jpg" alt="Lightspeed client result" loading="lazy"><img src="p14.jpg" alt="Lightspeed client result" loading="lazy"><img src="p10.jpg" alt="Lightspeed client result" loading="lazy"><img src="p15.jpg" alt="Lightspeed client result" loading="lazy"><img src="p11.jpg" alt="Lightspeed client result" loading="lazy"><img src="p13.jpg" alt="Lightspeed client result" loading="lazy"><img src="p09.jpg" alt="Lightspeed client result" loading="lazy"><img src="p14.jpg" alt="Lightspeed client result" loading="lazy"><img src="p10.jpg" alt="Lightspeed client result" loading="lazy"><img src="p15.jpg" alt="Lightspeed client result" loading="lazy"><img src="p11.jpg" alt="Lightspeed client result" loading="lazy"></div></div>
+ <div class="w" style="text-align:center;margin-top:18px"><a href="/mohammad/" class="tag">See Mohammad's full story →</a></div>
+</section>
+<main class="w">
 <section id="how"><div class="k">How it works</div><h2>Set it up once.<br><span class="g">Lightspeed does the work.</span></h2>
  <div class="steps">
   <div class="st"><div class="n">1</div><h3>Get Lightspeed</h3><p>One-time payment. Lifetime access.</p></div>
-  <div class="st"><div class="n">2</div><h3>We set it up with you 1:1</h3><p>Our team connects it to your prop firm account with you.</p></div>
-  <div class="st"><div class="n">3</div><h3>It passes your challenge</h3><p>Our prop firm passing system trades your challenge for you.</p></div>
-  <div class="st"><div class="n">4</div><h3>It helps you get paid</h3><p>Our payout securing system trades your funded account to help you get payouts.</p></div>
+  <div class="st"><div class="n">2</div><h3>We set it up 1:1</h3><p>Our team connects it to your prop firm account with you.</p></div>
+  <div class="st"><div class="n">3</div><h3>It passes your challenge</h3><p>Our passing system trades your challenge for you.</p></div>
+  <div class="st"><div class="n">4</div><h3>It helps you get paid</h3><p>Our payout securing system trades your funded account.</p></div>
  </div>
- <div class="gbox"><svg width="54" height="62" viewBox="0 0 24 28" style="flex:none;filter:drop-shadow(0 8px 18px rgba(47,201,154,.45))"><path d="M12 1 2 5v8c0 6.6 4.3 11.6 10 14 5.7-2.4 10-7.4 10-14V5z" fill="#2fc99a"/><path d="M7.5 14.2l3.2 3.2 6-6.4" fill="none" stroke="#06130e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Backed by our Pass Guarantee</b><p>If Lightspeed breaches your challenge, you get a refund. <a href="/terms/" style="text-decoration:underline">Terms apply.</a></p></div></div>
+ <div class="gbox"><svg width="48" height="56" viewBox="0 0 24 28" style="flex:none;filter:drop-shadow(0 8px 18px rgba(47,201,154,.45))"><path d="M12 1 2 5v8c0 6.6 4.3 11.6 10 14 5.7-2.4 10-7.4 10-14V5z" fill="#2fc99a"/><path d="M7.5 14.2l3.2 3.2 6-6.4" fill="none" stroke="#06130e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Backed by our Pass Guarantee</b><p>If Lightspeed breaches your challenge, you get a refund. <a href="/terms/" style="text-decoration:underline">Terms apply.</a></p></div></div>
 </section>
-<section id="proof"><div class="k">Proof</div><h2>Paid with Lightspeed.</h2><p class="sub">Real FTMO certificates from our Lightspeed clients.</p>
- <div class="wall"><img class="f" src="mohammad_cert_sm.jpg" alt="FTMO overall rewards: Mohammad, $8,059.60" width="640" height="640"><img src="cert_6294.jpg" alt="FTMO reward $6,294.83" width="480" height="480"><img src="cert_4816.jpg" alt="FTMO reward $4,816.00" width="480" height="480"><img src="cert_4198.jpg" alt="FTMO reward $4,198.40" width="480" height="480"></div>
- <div class="q" style="display:flex;gap:14px;align-items:center;margin-top:18px;padding:18px;flex-wrap:wrap"><div class="who" style="flex:1;min-width:220px"><img src="mohammad_av.jpg" alt=""><div><b>Mohammad W. · $8,059.60</b><span>Passed his FTMO 200K in under 2 weeks, then got paid in one month.</span></div></div><a class="btn gh" href="/mohammad/" style="white-space:nowrap;padding:10px 16px;min-height:44px;font-size:13.5px">See his story →</a></div>
-</section>
-<section id="get"><div class="k">What you get</div><h2>Everything included.</h2>
+<section><div class="k">What you get</div><h2>Everything included.</h2>
  <div class="inc">
   <div class="box"><h3>Included</h3><ul><li>Our prop firm passing system</li><li>Our payout securing system</li><li>FTMO + other supported firms</li><li>Use it on unlimited accounts</li><li>Lifetime access + lifetime support</li><li>Our upcoming mobile app</li><li>Backed by our Pass Guarantee</li></ul></div>
   <div class="box"><h3>🎁 Free bonuses</h3><ul><li>Access to DWY Management</li><li>All future updates, free for life</li><li>Private Discord with 100+ traders</li></ul></div>
  </div>
 </section>
-<div class="cta" id="buy"><div class="k">Get started</div><h2>One payment.<br><span class="g">Lifetime access.</span></h2>
- <div class="price"><s>$1,500</s>$750</div><p>One-time payment. No subscription.</p>
- <a class="btn" href="https://buy.stripe.com/3cI28sfwc7wN7qo7AGao80n">Get Lightspeed now →</a>
- <p class="small">Terms apply. Paying in crypto? Message us on Telegram and get 10% off.</p>
- <div class="elig"><b>Eligible challenges: Lightspeed only works on these</b><ul>
-  <li>FTMO 2-Step</li><li>FundedNext Stellar 2-Step</li><li>FundingPips 2-Step Standard (5% daily loss version)</li><li>Alpha Capital Alpha Pro 10% and Alpha Swing</li><li>The5ers High Stakes (10% max loss / 5% daily loss version)</li></ul>
-  <p>Any other plan or version isn't supported. By buying, you confirm your challenge is on this list and you agree to our <a href="/terms/" style="text-decoration:underline">Terms of Service</a>. Not sure yours qualifies? <a href="https://t.me/m/2w9Om65SYzM0" style="color:var(--g);font-weight:700">Message us before you buy →</a></p></div></div>
+<div class="cta" id="buy"><span class="tag">🔥 LIMITED-TIME DISCOUNT</span>
+ <div class="price"><s>$1,500</s>$750</div><p class="sub" style="margin-bottom:18px">One-time payment. Lifetime access.</p>
+ <a class="btn" href="https://buy.stripe.com/3cI28sfwc7wN7qo7AGao80n" style="min-width:260px">Get Lightspeed →</a>
+ <p class="fine">Terms apply. Works on supported challenges at FTMO, FundedNext, FundingPips, Alpha Capital, The5ers and other supported firms. By buying, you confirm your challenge is supported. Not sure? <a href="https://t.me/m/2w9Om65SYzM0">Message us first</a>. Paying in crypto? Message us for 10% off.</p></div>
 <section class="faq" style="padding-top:0"><div class="k">Questions</div><h2>Before you get started</h2>
- <details><summary>Which prop firms does it work on?</summary><p>FTMO, FundedNext, FundingPips, Alpha Capital and The5ers, on the eligible challenges listed above. Message us on Telegram and we'll confirm yours before you buy.</p></details>
+ <details><summary>Which prop firms does it work on?</summary><p>FTMO, FundedNext, FundingPips, Alpha Capital, The5ers and other supported firms. Message us on Telegram and we'll confirm yours.</p></details>
  <details><summary>Do I need to trade myself?</summary><p>No. Once it's set up, Lightspeed trades your account. Don't trade on the account yourself while it's running.</p></details>
  <details><summary>How does setup work?</summary><p>After you pay, our team sets it up with you 1:1 and connects it to your account.</p></details>
- <details><summary>What's the Pass Guarantee?</summary><p>If Lightspeed breaches your challenge, you get a refund. Conditions apply, see our <a href="/terms/" style="text-decoration:underline">Terms of Service</a>.</p></details>
  <details><summary>Is it a subscription?</summary><p>No. It's a one-time payment for lifetime access, lifetime support and all future updates.</p></details>
- <p style="margin:18px 0 0;text-align:center"><a href="https://t.me/m/2w9Om65SYzM0" style="color:var(--g);font-weight:700">Still got questions? Message us on Telegram →</a></p>
+ <p style="margin:18px 0 0;text-align:center"><a href="https://t.me/m/2w9Om65SYzM0" style="color:var(--g);font-weight:800">Still got questions? Message us on Telegram →</a></p>
 </section>
-<div style="height:40px"></div>
 </main>
-<footer>Trading involves risk, and most retail traders lose money; past results don't guarantee future results. Lightspeed does not guarantee a pass, profit or payout. Guarantees apply as set out in our <a href="/terms/" style="text-decoration:underline">Terms of Service</a>. Shared with the clients' permission.<br>© 2026 RapidPass</footer>
+<footer>Trading involves risk, and most retail traders lose money; past results don't guarantee future results. Lightspeed does not guarantee a pass, profit or payout. We're not affiliated with or endorsed by any prop firm named. Guarantees apply as set out in our <a href="/terms/" style="text-decoration:underline">Terms of Service</a>. Shared with the clients' permission.<br>© 2026 RapidPass</footer>
+<div class="sbar"><div class="in"><div class="p"><em>LIMITED TIME</em><s>$1,500</s>$750</div><a class="btn" href="https://buy.stripe.com/3cI28sfwc7wN7qo7AGao80n">Get Lightspeed →</a></div></div>
 </body></html>
