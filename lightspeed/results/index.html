@@ -13,7 +13,7 @@ h1{font:900 clamp(30px,6vw,46px)/1.05 Montserrat;letter-spacing:-.04em;text-alig
 <div id="g"></div>
 <div class="sbar"><a href="../#buy">Get Lightspeed →</a></div>
 <script>
-const T=['p00', 'p01', 'p02', 'p03', 'p04', 'p05', 'p06', 'p07', 'p08', 'p09', 'p10', 'p11', 'p12', 'p13', 'p14', 'p15', 'p16', 'p17', 'p18', 'p19', 'p20', 'p21', 'p22', 'p23', 'p24', 'p25'];const g=document.getElementById('g');let n=0;
+const T=['p00', 'p01', 'p02', 'p03', 'p04', 'p05', 'p06', 'p07', 'p08', 'p09', 'p10', 'p11', 'p12', 'p13', 'p14', 'p15', 'p16', 'p17', 'p18', 'p19', 'p20', 'p21', 'p22', 'p23', 'p24', 'p25', 'p26', 'p27', 'p29'];const g=document.getElementById('g');let n=0;
 function add(){const t=T.slice().sort(()=>Math.random()-.5);for(const x of t){const i=new Image();i.src='../'+x+'.jpg';i.alt='Lightspeed client result';i.loading='lazy';g.appendChild(i)}n++}
 add();add();
 addEventListener('scroll',()=>{if(innerHeight+scrollY>document.body.scrollHeight-1400&&n<40)add()},{passive:true});
