@@ -13,8 +13,12 @@ h1{font:900 clamp(30px,6vw,46px)/1.05 Montserrat;letter-spacing:-.04em;text-alig
 <div id="g"></div>
 <div class="sbar"><a href="https://t.me/m/EtgxRSD2ODk0">Get your challenge passed →</a></div>
 <script>
-const g=document.getElementById('g');let Q=[],k=0;
-function add(n){for(let c=0;c<n&&k<Q.length;c++,k++){const i=new Image();i.src='/trophy/'+Q[k];i.alt='Fast Pass client result';i.loading='lazy';i.decoding='async';g.appendChild(i)}}
-fetch('/trophy/').then(r=>r.text()).then(t=>{const o=t.match(/\{[^{}]*"f": "[^"]+"[^{}]*\}/g)||[];Q=o.filter(x=>/"g": "fp"/.test(x)).map(x=>x.match(/"f": "([^"]+)"/)[1]).sort(()=>Math.random()-.5);add(18)});
-addEventListener('scroll',()=>{if(innerHeight+scrollY>document.body.scrollHeight-1600)add(18)},{passive:true});
+const g=document.getElementById('g');let P=[],k=0,busy=false;
+async function more(n){if(busy||k>=P.length)return;busy=true;const ps=P.slice(k,k+n);k+=n;
+ const js=await Promise.all(ps.map(p=>fetch('/trophy/p/'+p.p+'.json').then(r=>r.json()).catch(()=>({}))));
+ js.forEach((j,x)=>{ps[x].f.forEach(f=>{if(!j[f])return;const i=new Image();i.src=j[f];i.alt='Fast Pass client result';i.decoding='async';g.appendChild(i)})});busy=false}
+fetch('/trophy/').then(r=>r.text()).then(t=>{const o=t.match(/\{[^{}]*"f": "[^"]+"[^{}]*\}/g)||[];const by={};
+ o.filter(x=>/"g": "fp"/.test(x)).forEach(x=>{const f=x.match(/"f": "([^"]+)"/)[1],p=(x.match(/"p": "([^"]+)"/)||[])[1];if(!p)return;(by[p]=by[p]||{p,f:[]}).f.push(f)});
+ P=Object.values(by).sort(()=>Math.random()-.5);more(3)});
+addEventListener('scroll',()=>{if(innerHeight+scrollY>document.body.scrollHeight-1600)more(3)},{passive:true});
 </script></body></html>
