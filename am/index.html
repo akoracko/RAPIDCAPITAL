@@ -67,7 +67,14 @@ footer{color:#6f6f6f;font-size:11.5px;text-align:center;padding:10px 18px 30px;m
 .br{display:flex;align-items:center;justify-content:space-between;padding:6px 0;border-top:1px solid rgba(255,255,255,.08);font:600 14px Montserrat}.br em{font-style:normal;font:900 11px Montserrat;color:var(--g);letter-spacing:.08em}
 .anim .val{transition:stroke-dashoffset 1.6s cubic-bezier(.2,.8,.2,1)}.anim .val2{transition:stroke-dashoffset 1.6s cubic-bezier(.2,.8,.2,1)}.cols em{transition:height 1.2s cubic-bezier(.2,.8,.2,1)}.bar u{transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
 .buybtn{white-space:nowrap;font-size:16px;padding:14px 16px}.sbar .btn{white-space:nowrap;font-size:14px}
-</style></head><body>
+</style><style>.cx{margin-top:12px;text-align:left}.cxb{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);color:#fafafa;border-radius:14px;padding:12px 14px;font:700 14px Montserrat,sans-serif;cursor:pointer}
+.cxb .l{display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left}.cxb .tg{font:800 10.5px Montserrat;color:#06130e;background:#2fc99a;border-radius:999px;padding:4px 8px;white-space:nowrap}
+.cxb .sw{width:38px;height:22px;border-radius:999px;background:rgba(255,255,255,.15);position:relative;flex:none;transition:.2s}.cxb .sw:after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:.2s}
+.cx.on .sw{background:#2fc99a}.cx.on .sw:after{left:19px}
+.cxp{display:none;margin-top:10px;border:1px solid rgba(47,201,154,.45);background:rgba(47,201,154,.07);border-radius:14px;padding:14px;font-size:13.5px;line-height:1.5}.cx.on .cxp{display:block}
+.cxp b{color:#2fc99a}.cxw{display:flex;gap:8px;margin:8px 0;align-items:center}.cxw code{flex:1;min-width:0;overflow-wrap:anywhere;font:600 12px ui-monospace,monospace;background:rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:9px}
+.cxw button{flex:none;background:#2fc99a;color:#06130e;border:0;border-radius:10px;padding:9px 12px;font:800 12px Montserrat;cursor:pointer}
+.cxp a{display:block;text-align:center;margin-top:10px;background:#2fc99a;color:#06130e;font:800 14px Montserrat;border-radius:999px;padding:12px}</style></head><body>
 <div class="ban">🔥 LIMITED-TIME DISCOUNT: <s>$1,500</s> $750</div>
 <nav><div class="np"><a class="logo" href="/"><img src="logo.jpg" alt=""><span>Rapid<b>Pass</b></span></a></div></nav>
 <main class="w">
@@ -133,7 +140,12 @@ footer{color:#6f6f6f;font-size:11.5px;text-align:center;padding:10px 18px 30px;m
  <div class="pr"><div class="pr1"><s>$1,500</s><span class="save">SAVE 50%</span></div><div class="pr2">$750</div><small>One-time payment · lifetime access</small></div>
  <a class="btn buybtn" href="https://buy.stripe.com/7sY14o5VC04laCAaMSao80r">Get Account Management →</a>
  <div class="trust"><span>🛡️ Lifetime Guarantee</span><span>🔒 Secure checkout</span></div>
- <p class="fine" style="margin-top:8px;font-size:10.5px">Terms apply. Works on funded accounts at Prime Funding, FTMO, FundedNext, FundingPips, Alpha Capital, The5ers and other supported firms. By buying, you confirm your account is supported. Already have Lightspeed? You already have this system, so don't buy it twice. Not sure? <a href="https://t.me/m/2w9Om65SYzM0">Message us first</a>. Crypto: message us for 10% off.</p>
+<div class="cx" id="cx"><button type="button" class="cxb" onclick="document.getElementById('cx').classList.toggle('on')"><span class="l">Pay with crypto<span class="tg">Get an extra 10% OFF</span></span><span class="sw"></span></button>
+<div class="cxp">Send <b>$675</b> <s style="opacity:.6">$750</s> in USDT, USDC or ETH, <b>ETH network ONLY</b>, to our wallet:
+<div class="cxw"><code id="cxa">0x0c6abe2c016787041ba81f874f1defe11b6efff1</code><button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText('0x0c6abe2c016787041ba81f874f1defe11b6efff1');this.textContent='Copied ✓'">Copy</button></div>
+Then send a screenshot of the payment to <b>@rapidpass</b> on Telegram and we'll get you set up.
+<a href="https://t.me/rapidpass">Send my screenshot →</a></div></div>
+ <p class="fine" style="margin-top:8px;font-size:10.5px">Terms apply. Works on funded accounts at Prime Funding, FTMO, FundedNext, FundingPips, Alpha Capital, The5ers and other supported firms. By buying, you confirm your account is supported. Already have Lightspeed? You already have this system, so don't buy it twice. Not sure? <a href="https://t.me/m/2w9Om65SYzM0">Message us first</a>.</p>
 </div></section>
 <section class="faq" style="padding-top:0"><div class="k">Questions</div><h2>Before you get started</h2>
  <details><summary>Which prop firms does it work on?</summary><p>Prime Funding, FTMO, FundedNext, FundingPips, Alpha Capital, The5ers and other supported firms. Message us on Telegram and we'll confirm yours.</p></details>
