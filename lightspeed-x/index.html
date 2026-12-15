@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex"><title>Lightspeed X | Join the waitlist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--g:#2fc99a;--gt:#06130e;--bg:#070a09;--ink:#fafafa;--mut:#a3a3a3;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;align-items:center;padding:28px 18px 40px;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:-20% -20% auto;height:720px;background:radial-gradient(560px 320px at 50% 0,rgba(47,201,154,.28),transparent 70%);pointer-events:none}
+.stars{position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(1px 1px at 20% 30%,rgba(255,255,255,.5),transparent),radial-gradient(1px 1px at 70% 20%,rgba(255,255,255,.4),transparent),radial-gradient(1.5px 1.5px at 85% 60%,rgba(47,201,154,.6),transparent),radial-gradient(1px 1px at 35% 75%,rgba(255,255,255,.35),transparent),radial-gradient(1px 1px at 55% 50%,rgba(255,255,255,.3),transparent),radial-gradient(1.5px 1.5px at 10% 85%,rgba(47,201,154,.5),transparent);animation:tw 4s ease-in-out infinite}
+@keyframes tw{50%{opacity:.5}}
+.card{position:relative;width:100%;max-width:480px;margin-top:6vh;text-align:center}
+.logo{width:86px;height:86px;border-radius:24px;margin:0 auto;box-shadow:0 0 0 1px rgba(47,201,154,.5),0 0 60px -8px rgba(47,201,154,.7);overflow:hidden}
+.logo img{width:100%;height:100%;object-fit:cover;display:block}
+.pill{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font:700 12px Montserrat;letter-spacing:.14em;color:var(--g);border:1px solid rgba(47,201,154,.45);background:rgba(47,201,154,.08);padding:6px 14px;border-radius:999px}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--g);box-shadow:0 0 10px var(--g);animation:pl 1.4s infinite}@keyframes pl{50%{opacity:.3}}
+h1{font:800 clamp(44px,12vw,68px)/1 Montserrat;letter-spacing:-.045em;margin-top:16px}
+h1 span{color:var(--g);text-shadow:0 0 34px rgba(47,201,154,.6)}
+.sub{color:#cfd9d5;font-size:17px;margin:14px auto 0;max-width:400px}
+.sub b{color:#fff}
+form{margin-top:26px;padding:20px;border-radius:24px;background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid var(--line);box-shadow:inset 0 1px 0 rgba(255,255,255,.15);backdrop-filter:blur(14px);text-align:left}
+label{display:block;font:600 12.5px Montserrat;color:var(--mut);margin:12px 4px 6px}label:first-child{margin-top:0}
+input{width:100%;font:600 16px Montserrat;color:#fff;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:14px;padding:14px 14px;outline:none}
+input:focus{border-color:rgba(47,201,154,.7);box-shadow:0 0 0 3px rgba(47,201,154,.18)}
+button{width:100%;margin-top:18px;border:0;cursor:pointer;background:var(--g);color:var(--gt);font:800 17px Montserrat;padding:16px;border-radius:999px;box-shadow:0 14px 36px -12px rgba(47,201,154,.85)}
+button:disabled{opacity:.6}
+.fine{margin-top:12px;color:var(--mut);font-size:12.5px;text-align:center}
+.done{display:none;margin-top:26px;padding:26px 20px;border-radius:24px;border:1px solid rgba(47,201,154,.5);background:linear-gradient(180deg,rgba(47,201,154,.14),rgba(47,201,154,.03))}
+.done b{display:block;font:800 22px Montserrat}.done p{color:#cfd9d5;margin-top:6px}
+.err{color:#ff7a7a;font-size:13px;margin-top:10px;text-align:center;display:none}
+</style></head><body><div class="stars"></div>
+<div class="card">
+ <div class="logo"><img src="/welcome/ls_logo.jpg" alt="Lightspeed"></div>
+ <div class="pill"><i></i>COMING SOON</div>
+ <h1>Lightspeed <span>X</span></h1>
+ <p class="sub">Our brand new system, built to get <b>payouts at a higher rate</b> than Lightspeed.</p>
+ <form id="f">
+  <label for="n">First name</label><input id="n" name="name" required autocomplete="given-name" placeholder="Your first name">
+  <label for="e">Email</label><input id="e" name="email" type="email" required autocomplete="email" placeholder="you@email.com">
+  <label for="t">Telegram username (optional)</label><input id="t" name="telegram" placeholder="@username">
+  <input type="hidden" name="list" value="Lightspeed X waitlist">
+  <button id="b" type="submit">Join the waitlist →</button>
+  <p class="err" id="er">Something went wrong. Please try again, or message us at @rapidpass on Telegram.</p>
+  <p class="fine">Be the first to hear when it launches. No spam.</p>
+ </form>
+ <div class="done" id="ok"><b>You're on the list ✅</b><p>We'll let you know the moment Lightspeed X launches.</p></div>
+</div>
+<script>
+const f=document.getElementById('f'),b=document.getElementById('b');
+f.addEventListener('submit',async e=>{e.preventDefault();b.disabled=true;b.textContent='Joining…';document.getElementById('er').style.display='none';
+ try{const r=await fetch('https://formspree.io/f/mwlbbyek',{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)});
+  if(!r.ok)throw 0;f.style.display='none';document.getElementById('ok').style.display='block'}
+ catch(_){b.disabled=false;b.textContent='Join the waitlist →';document.getElementById('er').style.display='block'}});
+</script></body></html>
