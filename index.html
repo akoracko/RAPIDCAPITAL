@@ -1,254 +1,135 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>RapidPass: your prop challenge passed in 24 hours, or our EA trades it for you</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<!DOCTYPE html><html lang="en" style="scroll-behavior:smooth"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RapidPass Fast Pass · We pass your Prime challenge</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--g:#2fc99a;--g2:#22a882;--gt:#0b1512}
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:Inter,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden;transition:background .35s,color .35s}
-a{color:inherit;text-decoration:none}img,video{display:block;max-width:100%}
-.w{max-width:1120px;margin:0 auto;padding:0 20px}
-h1,h2,h3,.mont{font-family:Montserrat,Inter,sans-serif;font-weight:700;letter-spacing:-.025em;line-height:1.08}
-/* THEMES — Fast Pass = light, EA = dark */
-body.fp{--bg:#ffffff;--bg2:#f5faf8;--card:#ffffff;--card2:#f7fbfa;--ink:#0b1512;--mut:#5e6e6a;--line:#e3ece9;--soft:#e9f8f3;--glow:rgba(47,201,154,.22);--grid:rgba(11,21,18,.035)}
-body.ea{--bg:#0f0f0f;--bg2:#131313;--card:#171717;--card2:#1c1c1c;--ink:#fafafa;--mut:#a3a3a3;--line:#292929;--soft:rgba(47,201,154,.12);--glow:rgba(47,201,154,.28);--grid:rgba(255,255,255,.03)}
-body{background:var(--bg);color:var(--ink)}
-.grn{color:var(--g)}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(1000px 600px at 50% 0,#000,transparent 75%);-webkit-mask-image:radial-gradient(1000px 600px at 50% 0,#000,transparent 75%);z-index:0}
-main,footer,nav,.topbar{position:relative;z-index:1}
-/* top bar */
-.topbar{background:var(--g);color:var(--gt);text-align:center;font:700 13px Inter;padding:9px 12px;letter-spacing:.01em}
-.topbar b{font-weight:800}
-/* floating nav */
-nav{position:sticky;top:12px;z-index:50;margin:14px auto 0;max-width:1120px;padding:0 20px}
-.nav{display:flex;justify-content:space-between;align-items:center;gap:14px;background:color-mix(in srgb,var(--card) 82%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:18px;padding:9px 10px 9px 16px;box-shadow:0 20px 50px -30px rgba(0,0,0,.35)}
-.logo{display:flex;align-items:center;gap:9px;font:800 19px Montserrat;letter-spacing:-.03em}.logo img{width:30px;height:30px;border-radius:8px}.logo b{color:var(--g)}
-.navr{display:flex;justify-content:flex-end;gap:8px}
-/* THE PORTAL SWITCH */
-.sw{position:relative;display:grid;grid-template-columns:1fr 1fr;background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:4px;min-width:330px}
-.sw .pill{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:999px;background:var(--g);box-shadow:0 8px 22px -8px var(--glow);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-body.ea .sw .pill{transform:translateX(100%)}
-.sw button{position:relative;z-index:1;border:0;background:transparent;cursor:pointer;padding:9px 16px;border-radius:999px;font:700 13.5px Inter;color:var(--mut);display:flex;flex-direction:column;align-items:center;line-height:1.15;transition:color .3s}
-.sw button small{font:600 10.5px Inter;opacity:.75;letter-spacing:.02em}
-.sw button.on{color:var(--gt)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--g);color:var(--gt);font:700 15px Inter;padding:14px 24px;border-radius:999px;transition:.2s;white-space:nowrap;border:0;cursor:pointer;box-shadow:0 14px 34px -14px var(--glow)}
-.btn:hover{background:var(--g2);transform:translateY(-1px)}
-.btn.sm{padding:10px 16px;font-size:13.5px}
-.btn.gh{background:transparent;color:var(--ink);border:1px solid var(--line);box-shadow:none}.btn.gh:hover{border-color:var(--g)}
-.chip{display:inline-flex;align-items:center;gap:8px;font:700 11.5px Inter;letter-spacing:.12em;text-transform:uppercase;color:var(--g);background:var(--soft);padding:7px 13px;border-radius:999px;border:1px solid color-mix(in srgb,var(--g) 30%,transparent)}
-.dot{width:7px;height:7px;border-radius:50%;background:var(--g);box-shadow:0 0 0 4px color-mix(in srgb,var(--g) 18%,transparent);animation:p 2s infinite}@keyframes p{50%{opacity:.4}}
-section{padding:84px 0}
-.sh{text-align:center;max-width:720px;margin:0 auto 40px}.sh h2{font-size:clamp(30px,4.6vw,48px);margin:14px 0 12px}.sh p{color:var(--mut);font-size:16.5px}
-/* doors */
-.doors{display:grid;gap:10px;max-width:560px;margin:22px auto 0}
-.door{display:flex;align-items:center;gap:14px;width:100%;border:0;cursor:pointer;text-align:left;border-radius:20px;padding:16px 18px;font:700 17px Inter;transition:.2s}
-.door:hover{transform:translateY(-2px)}
-.door .di{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:22px;flex:none;background:rgba(0,0,0,.12)}
-.door small{display:block;font:600 13px Inter;opacity:.8;margin-top:2px}
-.door .ar{margin-left:auto;font-size:22px}
-.door.fpd{background:var(--g);color:#06120e;box-shadow:0 16px 40px -16px rgba(47,201,154,.7)}
-.door.ead{background:#f2b84b;color:#1a1204;box-shadow:0 16px 40px -16px rgba(242,184,75,.7)}
-/* hero */
-.hero{text-align:center;padding:64px 0 28px}
-.hero h1{font-size:clamp(38px,6.4vw,66px);letter-spacing:-.035em;margin:20px auto 18px;max-width:940px}
-.lead{font-size:clamp(16px,1.9vw,18.5px);color:var(--mut);max-width:640px;margin:0 auto}.lead b{color:var(--ink);font-weight:600}
-.ctas{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px}
-.minis{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
-.mini{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 16px 10px 10px;font:600 14px Inter;transition:.2s}
-.mini:hover{border-color:var(--g);transform:translateY(-2px)}
-.mini .ic{width:38px;height:38px;border-radius:11px;background:var(--soft);display:grid;place-items:center;color:var(--g);font-size:18px}
-.mini span{color:var(--g)}
-.guar{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:13.5px;color:var(--mut)}.guar b{color:var(--ink)}
-.guar svg{width:16px;height:16px;fill:var(--g)}
-.trust{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:16px;font-size:13.5px;color:var(--mut)}.trust b{color:var(--ink)}
-.stars{color:var(--g);letter-spacing:2px}
-/* film */
-.film{position:relative;max-width:980px;margin:44px auto 0;border-radius:26px;padding:1px;background:linear-gradient(160deg,color-mix(in srgb,var(--g) 70%,transparent),var(--line) 35%,var(--line) 70%,color-mix(in srgb,var(--g) 40%,transparent))}
-.film:before{content:"";position:absolute;inset:-40px;z-index:-1;background:radial-gradient(500px 220px at 50% 100%,var(--glow),transparent 70%)}
-.film .in.one{display:block;padding:12px}.film .in{background:var(--card);border-radius:25px;padding:18px;display:grid;grid-template-columns:1.15fr .85fr;gap:22px;align-items:center}
-.film video{width:100%;border-radius:18px;background:#000;aspect-ratio:var(--ar);object-fit:cover}
-.film .fs{text-align:left;padding:8px 6px}.film h3{font-size:28px;margin:12px 0 8px}.film p{color:var(--mut);font-size:15px}
-.ticks{list-style:none;margin-top:14px;display:grid;gap:9px}.ticks li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
-.ticks li:before{content:"";flex:none;width:20px;height:20px;border-radius:50%;background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12l4 4 8-8' stroke='%230b1512' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/13px no-repeat;margin-top:2px}
-/* firm strip */
-.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;text-align:center}
-.strip .k{font:700 11.5px Inter;letter-spacing:.16em;color:var(--mut);text-transform:uppercase}
-.mq{overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);margin-top:14px}
-.mq .tr{display:flex;gap:40px;width:max-content;animation:mq 40s linear infinite}.mq:hover .tr{animation-play-state:paused}
-.mq.r .tr{animation-direction:reverse}@keyframes mq{to{transform:translateX(-50%)}}
-.firm{font:700 14px Inter;letter-spacing:.08em;color:var(--mut);white-space:nowrap}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:900px;margin:0 auto}
-.st{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;text-align:center}
-.st .n{font:800 30px Montserrat;color:var(--g);letter-spacing:-.03em}.st .l{font-size:13px;color:var(--mut);margin-top:2px}
-/* proof */
-.feat{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:24px;box-shadow:0 40px 90px -60px var(--glow)}
-.feat img{border-radius:18px;width:100%;border:1px solid var(--line)}
-.tag{display:inline-flex;align-items:center;gap:6px;font:800 11px Inter;letter-spacing:.1em;color:var(--g);background:var(--soft);padding:5px 10px;border-radius:999px}
-.big{font:800 clamp(44px,6vw,64px) Montserrat;color:var(--g);letter-spacing:-.04em;line-height:1;margin:14px 0 4px}
-.cap{font:700 11.5px Inter;letter-spacing:.14em;color:var(--mut);text-transform:uppercase}
-.feat h3{font-size:22px;margin:16px 0 8px}.feat p{color:var(--mut);font-size:15px}
-.cards{display:flex;gap:14px;width:max-content;animation:mq 60s linear infinite}
-.pc{width:220px;flex:none;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
-.pc img{width:100%;aspect-ratio:1;object-fit:cover}.pc .pm{padding:10px 12px;display:flex;justify-content:space-between;align-items:center;font-size:13px}.pc .pm b{font-weight:700}.pc .pm span{color:var(--g);font-weight:700}
-.convs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.convs img{border-radius:18px;border:1px solid var(--line);width:100%}
-/* how */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.sp{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;position:relative;overflow:hidden}
-.sp .t{font:700 12px Inter;color:var(--mut);letter-spacing:.06em}
-.sp .num{position:absolute;right:16px;top:8px;font:800 70px Montserrat;color:var(--soft);line-height:1}
-.sp h3{font-size:21px;margin:10px 0 8px}.sp p{color:var(--mut);font-size:14.5px}
-/* compare */
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:880px;margin:0 auto}
-.dc{border-radius:22px;padding:24px;border:1px solid var(--line);background:var(--card)}
-.dc.us{border-color:color-mix(in srgb,var(--g) 55%,transparent);background:linear-gradient(180deg,var(--soft),var(--card) 70%)}
-.dc .k{font:700 11.5px Inter;letter-spacing:.14em;color:var(--mut);text-transform:uppercase}.dc.us .k{color:var(--g)}
-.dc .pr{font:800 36px Montserrat;letter-spacing:-.03em;margin:8px 0 2px}.dc .pr small{font:600 16px Inter;color:var(--mut)}
-.dc ul{list-style:none;margin-top:14px;display:grid;gap:8px;font-size:14.5px}.dc li{display:flex;gap:9px}
-.dc.them li:before{content:"×";color:#d85c5c;font-weight:800}.dc.us li:before{content:"✓";color:var(--g);font-weight:800}
-.tbl{max-width:880px;margin:16px auto 0;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden}
-.tr2{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;align-items:center;border-top:1px solid var(--line);font-size:14.5px}.tr2:first-child{border-top:0;font:700 11.5px Inter;letter-spacing:.1em;color:var(--mut);text-transform:uppercase}
-.tr2>div{padding:14px 16px}.tr2>div:not(:first-child){text-align:center}.tr2 .us{background:var(--soft);color:var(--g);font-weight:800}
-.y{color:var(--g);font-weight:800}.n{color:#d85c5c;font-weight:800}.m{color:var(--mut)}
-/* pricing */
-.price{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:880px;margin:0 auto}
-.prc{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;position:relative}
-.prc.best{border-color:var(--g);box-shadow:0 40px 80px -50px var(--glow)}
-.rib{position:absolute;top:-12px;left:24px;background:var(--g);color:var(--gt);font:800 11px Inter;letter-spacing:.1em;padding:5px 12px;border-radius:999px}
-.prc h3{font-size:22px}.amt{font:800 46px Montserrat;letter-spacing:-.04em;margin:10px 0 0}.amt s{font:600 20px Inter;color:var(--mut);margin-left:8px}
-.prc .sub{color:var(--mut);font-size:14px;margin-bottom:6px}.prc .btn{width:100%;margin-top:20px}
-.opt{max-width:880px;margin:14px auto 0;border:1px dashed color-mix(in srgb,var(--g) 50%,transparent);border-radius:22px;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.opt p{color:var(--mut);font-size:15px}.opt b{color:var(--ink)}
-/* faq */
-.faq{max-width:780px;margin:0 auto}
-details{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-bottom:10px;padding:0 20px}
-summary{cursor:pointer;list-style:none;font:600 16px Inter;padding:18px 0;display:flex;justify-content:space-between;gap:12px}summary::-webkit-details-marker{display:none}
-summary:after{content:"+";color:var(--g);font-size:22px;line-height:1}details[open] summary:after{content:"–"}
-details p{color:var(--mut);padding:0 0 18px;font-size:15px}
-/* final */
-.final{text-align:center}.final .box{border-radius:28px;padding:56px 24px;background:radial-gradient(600px 260px at 50% 0,var(--soft),transparent 70%),var(--card);border:1px solid var(--line)}
-.final h2{font-size:clamp(30px,4.6vw,48px);margin:16px 0 8px}
-footer{border-top:1px solid var(--line);padding:34px 0 100px;font-size:12.5px;color:var(--mut)}
-footer .fl{display:flex;gap:18px;flex-wrap:wrap;font-weight:600;margin:14px 0}footer .fl a:hover{color:var(--g)}
-.portal{display:none}.portal.on{display:block;animation:fi .45s}@keyframes fi{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.mbar{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:60}.mbar .btn{width:100%}
-@media(max-width:920px){.navr .gh{display:none}.film .in,.feat,.duo,.price{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.steps,.convs{grid-template-columns:1fr}.opt{flex-direction:column;align-items:flex-start}section{padding:60px 0}.mbar{display:block}.tr2{grid-template-columns:1.3fr .8fr .8fr .8fr;font-size:13px}.tr2>div{padding:12px 8px}}
-@media(max-width:520px){.dk{display:none}.hero{padding-top:36px}.minis{display:grid;grid-template-columns:1fr 1fr}.mini{flex-direction:column;align-items:flex-start;padding:12px;gap:8px;font-size:13.5px}.sw button{padding:8px 6px;font-size:13px}.guar{display:block;text-align:center;max-width:300px;margin-left:auto;margin-right:auto}.guar svg{display:inline;vertical-align:-3px;margin-right:4px}.sw button small{font-size:10px}.convs{grid-template-columns:1fr 1fr}.pc{width:170px}}
-</style></head><body class="fp">
-<div class="topbar" id="tb"><span class="dk">Code <b>RAPID</b> = discount on your Prime challenge · </span>Not passed in 24h? <b>Full refund + $500</b></div>
-<nav><div class="nav">
- <a href="#" class="logo"><img src="img/logo.png" alt=""><span class="brand">Rapid<b>Pass</b></span></a><div></div>
- <div class="navr"><a class="btn gh sm" href="/trophy/">Results</a><a class="btn sm" id="ncta" href="https://t.me/m/EtgxRSD2ODk0" target="_blank" rel="noopener">Get started →</a></div>
-</div></nav>
-<main>
-<!-- ================= FAST PASS ================= -->
-<div class="portal on" id="p-fp">
-<section class="hero"><div class="w">
- <span class="chip"><span class="dot"></span>1,374+ accounts passed since 2024</span>
- <h1>We pass your challenge.<br><span class="grn">Then you get paid.</span></h1>
- <p class="lead">Buy your Prime challenge, send us the login and <b>our team passes it within 24 hours, guaranteed</b>. Then you get <b>lifetime access to SMC Edge</b>, our team's live trade room.</p>
- <div class="film" style="--ar:16/9"><div class="in one"><video src="img/fp_film.mp4" poster="img/fp_film.jpg" controls playsinline preload="none"></video></div></div>
- <div class="doors">
-  <button class="door fpd" data-door="fp"><span class="di">⚡</span><span>Fast Pass<small>We pass your Prime challenge in 24h</small></span><span class="ar">→</span></button>
-  <button class="door ead" data-door="ea"><span class="di">🤖</span><span>RapidPass EA<small>Our EA trades FTMO & other firms</small></span><span class="ar">→</span></button>
- </div>
- <div class="minis"><a class="mini" href="/trophy/"><div class="ic">🏆</div><div>Client results <span>→</span></div></a><a class="mini" href="https://prime-funding.com/rewards" target="_blank" rel="noopener"><div class="ic">⛓</div><div>Payouts on-chain <span>→</span></div></a></div>
- <div><div class="guar"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z"/></svg><b>Pass guarantee</b>· Not passed in 24h? Full refund + $500</div></div>
-</div></section>
-<div class="strip"><div class="w"><div class="k">Fast Pass is available on</div><div class="mont" style="font-size:22px;margin-top:6px">PRIME FUNDING <span class="m" style="font:600 14px Inter">· use code RAPID</span></div></div></div>
-<section style="padding-bottom:0"><div class="w"><div class="stats"><div class="st"><div class="n">1,374+</div><div class="l">Accounts passed</div></div><div class="st"><div class="n">24h</div><div class="l">Or refund + $500</div></div><div class="st"><div class="n">$400K</div><div class="l">Biggest account passed</div></div><div class="st"><div class="n">Daily</div><div class="l">Results posted</div></div></div></div></section>
-<section><div class="w"><div class="sh"><span class="chip">Real clients</span><h2>Don't take our word for it. <span class="grn">Take theirs.</span></h2><p>Real Prime passes and payouts. Every Prime payout can be checked on Prime's public ledger.</p></div>
- <div class="feat"><img src="img/conv_000.jpg" alt="Client conversation"><div><span class="tag">● PAID</span><div class="big">$3,935.40</div><div class="cap">Payout on Prime</div><h3>Passed by our team. Then paid.</h3><p>One login, a Prime challenge passed by our team, then a funded account paying out. Every Prime payout can be checked on the public ledger.</p><div class="ctas" style="justify-content:flex-start"><a class="btn gh" href="/trophy/">See every result →</a></div></div></div>
-</div>
- <div class="mq" style="margin-top:26px"><div class="cards"><div class="pc"><img loading="lazy" src="img/pay_000.jpg" alt=""><div class="pm"><b>Max H.</b><span>$709.08</span></div></div><div class="pc"><img loading="lazy" src="img/pass_000.jpg" alt=""><div class="pm"><b>Yui I.</b><span>$200K passed</span></div></div><div class="pc"><img loading="lazy" src="img/pay_002.jpg" alt=""><div class="pm"><b>Théo L.</b><span>$2,538.00</span></div></div><div class="pc"><img loading="lazy" src="img/pass_002.jpg" alt=""><div class="pm"><b>Megan H.</b><span>$300K passed</span></div></div><div class="pc"><img loading="lazy" src="img/pay_004.jpg" alt=""><div class="pm"><b>Adam J.</b><span>$3,935.40</span></div></div><div class="pc"><img loading="lazy" src="img/pass_001.jpg" alt=""><div class="pm"><b>Lucy F.</b><span>$100K passed</span></div></div><div class="pc"><img loading="lazy" src="img/pay_006.jpg" alt=""><div class="pm"><b>Mason T.</b><span>$2,429.60</span></div></div><div class="pc"><img loading="lazy" src="img/pass_004.jpg" alt=""><div class="pm"><b>Alba L.</b><span>$100K passed</span></div></div><div class="pc"><img loading="lazy" src="img/pay_009.jpg" alt=""><div class="pm"><b>Quentin L.</b><span>$1,263.50</span></div></div><div class="pc"><img loading="lazy" src="img/pass_005.jpg" alt=""><div class="pm"><b>Daniel S.</b><span>$50K passed</span></div></div>
- <div class="pc"><img loading="lazy" src="img/pay_000.jpg" alt=""><div class="pm"><b>Max H.</b><span>$709.08</span></div></div><div class="pc"><img loading="lazy" src="img/pass_000.jpg" alt=""><div class="pm"><b>Yui I.</b><span>$200K passed</span></div></div><div class="pc"><img loading="lazy" src="img/pay_002.jpg" alt=""><div class="pm"><b>Théo L.</b><span>$2,538.00</span></div></div><div class="pc"><img loading="lazy" src="img/pass_002.jpg" alt=""><div class="pm"><b>Megan H.</b><span>$300K passed</span></div></div><div class="pc"><img loading="lazy" src="img/pay_004.jpg" alt=""><div class="pm"><b>Adam J.</b><span>$3,935.40</span></div></div><div class="pc"><img loading="lazy" src="img/pass_001.jpg" alt=""><div class="pm"><b>Lucy F.</b><span>$100K passed</span></div></div><div class="pc"><img loading="lazy" src="img/pay_006.jpg" alt=""><div class="pm"><b>Mason T.</b><span>$2,429.60</span></div></div><div class="pc"><img loading="lazy" src="img/pass_004.jpg" alt=""><div class="pm"><b>Alba L.</b><span>$100K passed</span></div></div><div class="pc"><img loading="lazy" src="img/pay_009.jpg" alt=""><div class="pm"><b>Quentin L.</b><span>$1,263.50</span></div></div><div class="pc"><img loading="lazy" src="img/pass_005.jpg" alt=""><div class="pm"><b>Daniel S.</b><span>$50K passed</span></div></div></div></div>
- <div class="w" style="margin-top:26px"><div class="convs"><img loading="lazy" src="img/conv_001.jpg" alt=""><img loading="lazy" src="img/conv_002.jpg" alt=""><img loading="lazy" src="img/conv_003.jpg" alt=""></div></div>
-</section>
-<section style="background:var(--bg2)"><div class="w"><div class="sh"><span class="chip">How it works</span><h2>Login to funded. <span class="grn">Same day.</span></h2><p>A typical Fast Pass, start to finish.</p></div>
- <div class="steps"><div class="sp"><div class="num">1</div><div class="t">08:02</div><h3>Send the login</h3><p>Buy your Prime challenge with code RAPID, pay the pass fee and send us the login.</p></div>
- <div class="sp"><div class="num">2</div><div class="t">08:30 → 21:40</div><h3>We pass it</h3><p>Our team trades it inside every rule. Prime emails you: passed. Inside 24 hours, or refund + $500.</p></div>
- <div class="sp"><div class="num">3</div><div class="t">NEXT DAY</div><h3>SMC Edge</h3><p>Every trade our team takes, straight to your phone, to help you get consistent payouts.</p></div></div>
-</div></section>
-<section><div class="w"><div class="sh"><span class="chip">The maths</span><h2>Costs less than <span class="grn">one failed challenge.</span></h2><p>Every fail means paying for the challenge again.</p></div>
- <div class="duo"><div class="dc them"><div class="k">Passing it yourself</div><div class="pr">Again <small>after every fail</small></div><ul><li>Weeks in front of the charts</li><li>One bad day ends the attempt</li><li>No plan once you're funded</li></ul></div>
- <div class="dc us"><div class="k">With Fast Pass</div><div class="pr">Once <small>one pass fee</small></div><ul><li>Passed within 24 hours</li><li>Not passed? Full refund + $500</li><li>Lifetime SMC Edge + SMC course</li></ul></div></div>
- <div class="tbl"><div class="tr2"><div></div><div>On your own</div><div>Most services</div><div class="us">RapidPass</div></div>
- <div class="tr2"><div>Passed in 24 hours</div><div class="n">×</div><div class="m">–</div><div class="us">✓</div></div>
- <div class="tr2"><div>Refund + $500 if not passed</div><div class="n">×</div><div class="n">×</div><div class="us">✓</div></div>
- <div class="tr2"><div>Lifetime live trade room</div><div class="n">×</div><div class="n">×</div><div class="us">✓</div></div>
- <div class="tr2"><div>Payouts verifiable on-chain</div><div class="n">×</div><div class="m">–</div><div class="us">✓</div></div></div>
-</div></section>
-<section id="pricing-fp" style="background:var(--bg2)"><div class="w"><div class="sh"><span class="chip">Get started</span><h2>One message. <span class="grn">Funded tomorrow.</span></h2><p>Message our team and we'll send you everything you need: the steps, the Prime discount code and your spot for today.</p></div>
- <div class="price" style="grid-template-columns:1fr"><div class="prc best" style="max-width:560px;margin:0 auto;text-align:center"><span class="rib">FAST PASS</span><h3>Your challenge, passed for you</h3>
-  <ul class="ticks" style="text-align:left;max-width:340px;margin:16px auto 0"><li>Passed within 24 hours</li><li>Not passed? Full refund + $500</li><li>Lifetime access to SMC Edge</li><li>Full SMC trading course</li></ul><a class="btn" href="https://t.me/m/EtgxRSD2ODk0" target="_blank" rel="noopener">Message us to get started →</a></div></div>
- <div class="opt"><p><span class="chip">Optional upgrade</span><br><br><b>Account Management.</b> Rather not trade the funded account yourself? After your pass you can choose to upgrade: our team trades it for you, with a payout <b>within 14 days or your money back</b>.</p><a class="btn gh" href="https://t.me/m/EtgxRSD2ODk0" target="_blank" rel="noopener">Ask about Management</a></div>
-</div></section>
-<section><div class="w faq"><div class="sh"><span class="chip">Straight answers</span><h2>Everything people ask <span class="grn">before buying.</span></h2></div>
- <details><summary>What if you don't pass my challenge?</summary><p>If it's not passed within 24 hours of us starting (market hours), you get a full refund of the pass fee plus $500, whatever the reason.</p></details>
- <details><summary>Which prop firm do you pass?</summary><p>Prime Funding. Buy your challenge there with code RAPID, then send us your login.</p></details>
- <details><summary>Do I need any trading experience?</summary><p>No. We trade the challenge for you. Once you're funded, SMC Edge sends you the exact trades our team takes.</p></details>
- <details><summary>Can you trade the funded account for me?</summary><p>Yes, if you choose to. Account Management is an optional upgrade after your pass: a payout within 14 days or your money back.</p></details>
- <details><summary>Is my login safe?</summary><p>We only use it to trade the challenge inside the firm's rules. We never withdraw or change your details.</p></details>
- <details><summary>Not on Prime? Trading FTMO or another firm?</summary><p>Switch to the RapidPass EA at the top of the page.</p></details>
-</div></section>
-<section class="final"><div class="w"><div class="box"><span class="chip"><span class="dot"></span>Limited spots each day</span><h2>Pass with us. <span class="grn">Get paid with SMC Edge.</span></h2><p class="m">Message our team. Real people, straight answers.</p><div class="ctas"><a class="btn" href="https://t.me/m/EtgxRSD2ODk0" target="_blank" rel="noopener">Pass my challenge →</a><a class="btn gh" href="https://t.me/fundedrapidpass" target="_blank" rel="noopener">Results channel</a></div></div></div></section>
-</div>
-<!-- ================= EA ================= -->
-<div class="portal" id="p-ea">
-<section class="hero"><div class="w">
- <span class="chip"><span class="dot"></span>Runs on FTMO & the top firms</span>
- <h1>Let our EA trade it.<br><span class="grn">On autopilot.</span></h1>
- <p class="lead">A plug & play trading bot built around prop firm rules. <b>3 data-backed strategies</b>, drawdown protection built in, set up with you <b>1:1</b>, and support until your first <b>$5K</b>.</p>
- <div class="film" style="--ar:16/9"><div class="in one"><video src="img/ea_film.mp4" poster="img/ea_film.jpg" controls playsinline preload="none"></video></div></div>
- <div class="doors">
-  <button class="door fpd" data-door="fp"><span class="di">⚡</span><span>Fast Pass<small>We pass your Prime challenge in 24h</small></span><span class="ar">→</span></button>
-  <button class="door ead" data-door="ea"><span class="di">🤖</span><span>RapidPass EA<small>Our EA trades FTMO & other firms</small></span><span class="ar">→</span></button>
- </div>
- <div class="minis"><a class="mini" href="/trophy/#ea"><div class="ic">🏆</div><div>EA results <span>→</span></div></a><a class="mini" href="https://t.me/therapidpassea" target="_blank" rel="noopener"><div class="ic">📈</div><div>Live EA channel <span>→</span></div></a></div>
- <div><div class="guar"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z"/></svg><b>Support guarantee</b>· 1:1 support until your first $5K</div></div>
-</div></section>
-<div class="strip"><div class="k">Built for challenges at firms like</div><div class="mq"><div class="tr"><span class="firm">FTMO</span><span class="firm">FUNDEDNEXT</span><span class="firm">FUNDINGPIPS</span><span class="firm">THE5ERS</span><span class="firm">ALPHA CAPITAL</span><span class="firm">TRADEIFY</span><span class="firm">QT FUNDED</span><span class="firm">TRADERSCALE</span><span class="firm">FTMO</span><span class="firm">FUNDEDNEXT</span><span class="firm">FUNDINGPIPS</span><span class="firm">THE5ERS</span><span class="firm">ALPHA CAPITAL</span><span class="firm">TRADEIFY</span><span class="firm">QT FUNDED</span><span class="firm">TRADERSCALE</span></div></div></div>
-<section style="padding-bottom:0"><div class="w"><div class="stats"><div class="st"><div class="n">$8,059</div><div class="l">One client's FTMO rewards</div></div><div class="st"><div class="n">3</div><div class="l">Built-in strategies</div></div><div class="st"><div class="n">1:1</div><div class="l">Done-for-you setup</div></div><div class="st"><div class="n">24/7</div><div class="l">Live support</div></div></div></div></section>
-<section><div class="w"><div class="sh"><span class="chip">EA results</span><h2>Don't take our word for it. <span class="grn">Take theirs.</span></h2><p>Real certificates from traders running our EA.</p></div>
- <div class="feat"><img src="img/s_ftmo-kayzee-14201.jpg" alt="FTMO reward certificate"><div><span class="tag">● PAID</span><div class="big">$14,201.87</div><div class="cap">FTMO reward</div><h3>The EA traded it. He got paid.</h3><p>Fixed risk on every trade, inside FTMO's rules, all the way to the reward. More results are posted daily in our EA channel.</p><div class="ctas" style="justify-content:flex-start"><a class="btn gh" href="/trophy/#ea">See every EA result →</a></div></div></div>
-</div>
- <div class="mq" style="margin-top:26px"><div class="cards"><div class="pc"><img loading="lazy" src="img/s_cert-alpha-capital-ishaq.jpg" alt=""><div class="pm"><b>Ishaq A.</b><span>Passed</span></div></div><div class="pc"><img loading="lazy" src="img/s_ftmo-bumba-6294.jpg" alt=""><div class="pm"><b>Bumba</b><span>$6,294.83</span></div></div><div class="pc"><img loading="lazy" src="img/s_cert-qt-yaseen-funded.jpg" alt=""><div class="pm"><b>Yaseen S.</b><span>£100K funded</span></div></div><div class="pc"><img loading="lazy" src="img/s_oct26-traderscale-cole-6549.jpg" alt=""><div class="pm"><b>Cole W.</b><span>$6,549.60</span></div></div><div class="pc"><img loading="lazy" src="img/s_cert-ftmo-hashir-zaman-1.jpg" alt=""><div class="pm"><b>Hashir Z.</b><span>Passed</span></div></div><div class="pc"><img loading="lazy" src="img/s_equityedge-payout-amgad-dec30.jpg" alt=""><div class="pm"><b>Amgad M.</b><span>Payout</span></div></div><div class="pc"><img loading="lazy" src="img/s_cert-qt-funded-ishaq.jpg" alt=""><div class="pm"><b>Ishaq A.</b><span>$50K funded</span></div></div>
- <div class="pc"><img loading="lazy" src="img/s_cert-alpha-capital-ishaq.jpg" alt=""><div class="pm"><b>Ishaq A.</b><span>Passed</span></div></div><div class="pc"><img loading="lazy" src="img/s_ftmo-bumba-6294.jpg" alt=""><div class="pm"><b>Bumba</b><span>$6,294.83</span></div></div><div class="pc"><img loading="lazy" src="img/s_cert-qt-yaseen-funded.jpg" alt=""><div class="pm"><b>Yaseen S.</b><span>£100K funded</span></div></div><div class="pc"><img loading="lazy" src="img/s_oct26-traderscale-cole-6549.jpg" alt=""><div class="pm"><b>Cole W.</b><span>$6,549.60</span></div></div><div class="pc"><img loading="lazy" src="img/s_cert-ftmo-hashir-zaman-1.jpg" alt=""><div class="pm"><b>Hashir Z.</b><span>Passed</span></div></div><div class="pc"><img loading="lazy" src="img/s_equityedge-payout-amgad-dec30.jpg" alt=""><div class="pm"><b>Amgad M.</b><span>Payout</span></div></div><div class="pc"><img loading="lazy" src="img/s_cert-qt-funded-ishaq.jpg" alt=""><div class="pm"><b>Ishaq A.</b><span>$50K funded</span></div></div></div></div>
-</section>
-<section style="background:var(--bg2)"><div class="w"><div class="sh"><span class="chip">How it works</span><h2>Set it up once. <span class="grn">It trades for you.</span></h2></div>
- <div class="steps"><div class="sp"><div class="num">1</div><div class="t">DAY 1</div><h3>Claim your EA</h3><p>Pay once, get access and your private Discord.</p></div><div class="sp"><div class="num">2</div><div class="t">DAY 1–2</div><h3>We set it up 1:1</h3><p>A specialist sets it up on your account with you, inside your firm's rules.</p></div><div class="sp"><div class="num">3</div><div class="t">FROM THEN ON</div><h3>It trades on autopilot</h3><p>Drawdown protection built in. We support you until your first $5K.</p></div></div>
-</div></section>
-<section><div class="w"><div class="sh"><span class="chip">The maths</span><h2>Costs less than <span class="grn">a few failed challenges.</span></h2><p>A $100K challenge costs hundreds, and every fail means buying it again.</p></div>
- <div class="duo"><div class="dc them"><div class="k">Trading it yourself</div><div class="pr">Again <small>after every fail</small></div><ul><li>Hours in front of the charts</li><li>Revenge trades after a loss</li><li>One bad day ends the account</li></ul></div>
- <div class="dc us"><div class="k">With the RapidPass EA</div><div class="pr">Once <small>one-time, yours for life</small></div><ul><li>Fixed risk on every trade</li><li>Use it on unlimited accounts</li><li>1:1 support until your first $5K</li></ul></div></div>
- <div class="tbl"><div class="tr2"><div></div><div>On your own</div><div>Typical EA</div><div class="us">RapidPass EA</div></div>
- <div class="tr2"><div>Built around prop firm rules</div><div class="n">×</div><div class="m">–</div><div class="us">✓</div></div>
- <div class="tr2"><div>Set up with you 1:1</div><div class="n">×</div><div class="n">×</div><div class="us">✓</div></div>
- <div class="tr2"><div>Trades while you work or sleep</div><div class="n">×</div><div class="y">✓</div><div class="us">✓</div></div>
- <div class="tr2"><div>Lifetime live trade room</div><div class="n">×</div><div class="n">×</div><div class="us">✓</div></div></div>
-</div></section>
-<section style="background:var(--bg2)"><div class="w"><div class="sh"><span class="chip">Get started</span><h2>One message. <span class="grn">Set up 1:1.</span></h2><p>Message our team and we'll get your EA set up with you, on the account you already trade. Payment plans available.</p></div>
- <div class="price" style="grid-template-columns:1fr"><div class="prc best" style="max-width:560px;margin:0 auto;text-align:center"><span class="rib">RAPIDPASS EA</span><h3>Pay once. Keep it for life.</h3>
-  <ul class="ticks" style="text-align:left;max-width:360px;margin:16px auto 0"><li>The EA + 3 strategies</li><li>1:1 done-for-you setup</li><li>Support until your first $5K</li><li>Lifetime access to SMC Edge</li><li>Every future update, free</li></ul><a class="btn" href="https://t.me/m/2w9Om65SYzM0" target="_blank" rel="noopener">Message us to claim your EA →</a></div></div>
-</div></section>
-<section><div class="w faq"><div class="sh"><span class="chip">Straight answers</span><h2>Everything people ask <span class="grn">before buying.</span></h2></div>
- <details><summary>Which firms does it work on?</summary><p>FTMO and the top CFD prop firms on MT4/MT5. A futures version is coming soon.</p></details>
- <details><summary>Do I need to know how to trade?</summary><p>No. We set it up with you 1:1 and it trades on autopilot.</p></details>
- <details><summary>What's guaranteed?</summary><p>1:1 support until your first $5K. Trading results themselves are never guaranteed.</p></details>
- <details><summary>Rather we pass it for you?</summary><p>Switch to Fast Pass at the top of the page: we pass your Prime challenge in 24 hours, or a full refund + $500.</p></details>
-</div></section>
-<section class="final"><div class="w"><div class="box"><span class="chip"><span class="dot"></span>EA spots are limited every month</span><h2>Let it trade. <span class="grn">You get on with your day.</span></h2><p class="m">Message our team. Real people, straight answers.</p><div class="ctas"><a class="btn" href="https://t.me/m/2w9Om65SYzM0" target="_blank" rel="noopener">Claim my EA →</a><a class="btn gh" href="https://t.me/therapidpassea" target="_blank" rel="noopener">EA channel</a></div></div></div></section>
+:root{--g:#2fc99a;--gt:#06130e;--bg:#0a0a0a;--card:#121212;--ink:#fafafa;--mut:#a3a3a3;--line:rgba(255,255,255,.09)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}html,body{overflow-x:clip}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:86px}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%;height:auto}
+.w{max-width:1080px;margin:0 auto;padding:0 18px;position:relative}.g{color:var(--g)}
+.ban{position:relative;overflow:hidden;background:linear-gradient(90deg,#0d7a5c,#2fc99a,#b7ffe6,#2fc99a,#0d7a5c);background-size:300% 100%;animation:bg 6s linear infinite;color:#03130d;text-align:center;font:800 13.5px Montserrat;padding:9px 12px;letter-spacing:.01em}
+.ban:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.75) 50%,transparent 70%);transform:translateX(-100%);animation:sh 2.6s ease-in-out infinite}
+.ban s{opacity:.6}@keyframes bg{to{background-position:300% 0}}@keyframes sh{to{transform:translateX(100%)}}
+nav{position:sticky;top:0;z-index:40;background:rgba(10,10,10,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.np{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:9px 18px}
+.logo{display:flex;align-items:center;gap:8px;font:800 16px Montserrat;letter-spacing:-.03em}.logo img{width:26px;height:26px;border-radius:7px}.logo b{color:var(--g)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--g);color:var(--gt);font:800 15px Montserrat;padding:14px 24px;border-radius:999px;min-height:50px;box-shadow:0 12px 34px -12px rgba(47,201,154,.9);position:relative;overflow:hidden}
+.btn:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-100%);animation:sh 3.2s ease-in-out infinite}
+.np .btn{padding:8px 16px;min-height:38px;font-size:13.5px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;padding:34px 0 18px}
+h1{font:900 clamp(34px,6.2vw,56px)/1.02 Montserrat;letter-spacing:-.045em}
+.lead{color:var(--mut);font-size:16px;margin:12px 0 20px;max-width:480px}
+.vis{position:relative;border-radius:24px;overflow:hidden;border:1px solid rgba(47,201,154,.4);box-shadow:0 40px 90px -40px rgba(47,201,154,.7)}
+.vis .badge{position:absolute;left:14px;bottom:14px;right:14px;display:flex;align-items:center;gap:12px;background:rgba(10,10,10,.78);backdrop-filter:blur(10px);border:1px solid rgba(47,201,154,.4);border-radius:16px;padding:10px 12px}
+.vis .badge img{width:40px;height:40px;border-radius:50%;border:2px solid var(--g)}.vis .badge b{display:block;font-size:14px}.vis .badge span{color:var(--mut);font-size:12px}.vis .badge .amt{margin-left:auto;font:900 20px Montserrat;color:var(--g)}
+.firms{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px}.firms small{color:var(--mut);font:700 11px Montserrat;letter-spacing:.12em;text-transform:uppercase;margin-right:4px}.fm{font:800 13px Montserrat;padding:7px 12px;border-radius:10px;background:#151515;border:1px solid var(--line);color:#e9e9e9}
+.mq{overflow:hidden;margin-top:14px;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}.tr{display:flex;gap:12px;width:max-content;animation:mq 60s linear infinite}.mq.rev .tr{animation-direction:reverse;animation-duration:70s}
+.tr img{height:190px;width:auto;border-radius:14px;border:1px solid var(--line)}@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:56px 0 6px}.k{color:var(--g);font:800 12px Montserrat;letter-spacing:.16em;text-transform:uppercase}
+h2{font:900 clamp(27px,4.4vw,40px)/1.08 Montserrat;letter-spacing:-.04em;margin:8px 0 6px}.sub{color:var(--mut);font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}.st{background:linear-gradient(180deg,#151515,#101010);border:1px solid var(--line);border-radius:20px;padding:20px}.st .n{width:38px;height:38px;border-radius:12px;background:var(--g);color:var(--gt);font:900 17px Montserrat;display:flex;align-items:center;justify-content:center;margin-bottom:12px;box-shadow:0 10px 24px -10px rgba(47,201,154,.9)}.st h3{font:800 16.5px/1.3 Montserrat;margin-bottom:4px}.st p{color:var(--mut);font-size:14px}
+.gbox{display:flex;gap:16px;align-items:center;margin-top:18px;background:linear-gradient(180deg,#132019,#0f1210);border:1px solid rgba(47,201,154,.45);border-radius:20px;padding:20px}.gbox b{font:800 18px Montserrat;display:block}.gbox p{color:var(--mut);font-size:14px}
+.inc{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}.box h3{font:800 17px Montserrat;margin-bottom:10px}.box li{list-style:none;padding:7px 0;border-top:1px solid var(--line);font-size:15px}.box li:first-of-type{border-top:0}.box li:before{content:"✓";color:var(--g);font-weight:900;margin-right:10px}
+.cta{margin:56px 0 30px;text-align:center;background:radial-gradient(500px 220px at 50% 0%,rgba(47,201,154,.25),transparent 70%),#0f1311;border:1px solid rgba(47,201,154,.45);border-radius:26px;padding:40px 20px}
+.price{font:900 clamp(40px,7vw,56px) Montserrat;letter-spacing:-.03em;margin:8px 0 2px}.price s{color:#6f6f6f;font-size:.5em;margin-right:10px}
+.tag{display:inline-block;background:rgba(47,201,154,.14);color:var(--g);border:1px solid rgba(47,201,154,.45);font:800 12px Montserrat;letter-spacing:.06em;padding:5px 12px;border-radius:999px}
+.fine{color:#7c7c7c;font-size:11.5px;line-height:1.5;max-width:520px;margin:14px auto 0}.fine a{text-decoration:underline}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:10px}.faq summary{font-weight:800;cursor:pointer;list-style:none}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";float:right;color:var(--g);font-weight:900}.faq details[open] summary:after{content:"–"}.faq p{color:var(--mut);font-size:14.5px;margin-top:8px}
+.sbar{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(10,10,10,.94);backdrop-filter:blur(12px);border-top:1px solid rgba(47,201,154,.3)}.sbar .in{max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:14px}.sbar .btn{flex:1;max-width:420px;margin-left:auto;min-height:52px}.sbar .p{font:900 20px Montserrat;line-height:1.1}.sbar .p s{color:#6f6f6f;font-size:12px;display:block;font-weight:700}.sbar .p em{font-style:normal;color:var(--g);font-size:11px;font-weight:800;display:block;letter-spacing:.04em}
+footer{color:#6f6f6f;font-size:11.5px;text-align:center;padding:10px 18px 30px;max-width:720px;margin:0 auto}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:20px;padding-top:20px}.steps{grid-template-columns:1fr 1fr}.inc{grid-template-columns:1fr}.tr img{height:150px}h1{font-size:38px}.sbar .btn{max-width:none}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+.hero1{text-align:center;padding:30px 0 6px}.hero1 .lead{margin:12px auto 18px}
+.logos{display:flex;flex-wrap:wrap;gap:16px 22px;justify-content:center;align-items:center;margin:22px auto 6px;max-width:720px}.logos small{width:100%;color:var(--mut);font:800 11px Montserrat;letter-spacing:.14em;text-transform:uppercase}.logos img{height:22px;width:auto;opacity:.9}.logos .t5{font:800 19px Montserrat;letter-spacing:-.02em;opacity:.9}
+.vsl{margin:20px auto 0;max-width:820px;border-radius:22px;overflow:hidden;border:1px solid rgba(47,201,154,.45);box-shadow:0 40px 90px -40px rgba(47,201,154,.7);background:#000}.vsl video{display:block;width:100%;aspect-ratio:16/9}
+.two{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+@media(max-width:860px){.logos img{height:17px}.logos .t5{font-size:15px}}
+.stats4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}.stats4 div{background:linear-gradient(180deg,#151a17,#101010);border:1px solid rgba(47,201,154,.3);border-radius:18px;padding:18px}.stats4 b{display:block;font:900 32px Montserrat;color:var(--g);letter-spacing:-.03em}.stats4 span{color:var(--mut);font-size:13px;line-height:1.4}
+.pf{display:grid;grid-template-columns:1.4fr 1fr;gap:12px;margin-top:12px}.pfl,.pfr{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}.bar{display:grid;grid-template-columns:70px 1fr 46px;gap:10px;align-items:center;margin-top:10px;font-size:13px}.bar i{font-style:normal;color:var(--mut)}.bar em{height:10px;border-radius:9px;background:#1d1d1d;overflow:hidden}.bar u{display:block;height:100%;background:linear-gradient(90deg,#1c8f6c,#2fc99a)}.bar b{text-align:right}.pfr .big{font:900 34px Montserrat;color:var(--g);letter-spacing:-.03em}.pfr span{color:var(--mut);font-size:13px}
+@media(max-width:860px){.stats4{grid-template-columns:1fr 1fr}.stats4 b{font-size:26px}.pf{grid-template-columns:1fr}}
+.rings{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}.rg{position:relative;background:linear-gradient(180deg,#151a17,#101010);border:1px solid rgba(47,201,154,.3);border-radius:18px;padding:16px 10px;text-align:center}.rg svg{width:110px;height:110px;transform:rotate(-90deg)}.rg .trk{fill:none;stroke:#1f1f1f;stroke-width:10}.rg .val{fill:none;stroke:var(--g);stroke-width:10;stroke-linecap:round;filter:drop-shadow(0 0 6px rgba(47,201,154,.6))}.rg b{position:absolute;left:0;right:0;top:56px;font:900 24px Montserrat}.rg span{display:block;font-weight:800;font-size:13.5px;margin-top:6px}.rg small{color:var(--mut);font-size:12px}
+.donut{display:flex;align-items:center;gap:16px;margin-top:10px}.donut svg{width:110px;height:110px;flex:none;transform:rotate(-90deg)}.trk2{fill:none;stroke:#3a2222;stroke-width:16}.val2{fill:none;stroke:var(--g);stroke-width:16}.donut b{display:block;font:900 20px Montserrat}.donut span{display:block;color:var(--mut);font-size:13px}
+.cols{display:flex;align-items:flex-end;gap:14px;height:150px;margin-top:12px}.cols div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:4px}.cols em{width:100%;max-width:46px;border-radius:8px 8px 3px 3px;background:linear-gradient(180deg,#2fc99a,#13654d);box-shadow:0 0 18px -6px rgba(47,201,154,.8)}.cols b{font-size:13px;order:-1}.cols i{font-style:normal;color:var(--mut);font-size:12px}
+.rules div{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line);font-size:14px}.rules div:first-child{border-top:0}.rules span{color:var(--mut)}
+.pf.one{grid-template-columns:1fr}.dual{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}.pf{grid-template-columns:1fr 1fr}
+.tr img.tall{height:190px}
+.buyx{padding-top:30px}.buyx .card{scroll-margin-top:62px;background:radial-gradient(420px 200px at 50% 0%,rgba(47,201,154,.2),transparent 70%),#0f1311;border:1px solid rgba(47,201,154,.45);border-radius:24px;padding:18px 16px;max-width:560px;margin:0 auto}
+.cols2{display:grid;grid-template-columns:1.15fr 1fr;gap:10px}.cols2 h4{font:800 13px Montserrat;margin-bottom:4px}.cols2 li{list-style:none;font-size:12.5px;padding:3px 0;line-height:1.35}.cols2 li:before{content:"✓ ";color:var(--g);font-weight:900}
+.pricebar{margin-top:12px;text-align:center;border-top:1px solid var(--line);padding-top:10px}.pricebar small{color:var(--mut);font-size:12px}
+@media(max-width:860px){.rings{grid-template-columns:1fr 1fr 1fr;gap:8px}.rg{padding:10px 4px}.rg svg{width:84px;height:84px}.rg b{top:42px;font-size:19px}.rg span{font-size:11.5px}.rg small{font-size:10.5px}.pf{grid-template-columns:1fr}.dual .big{font-size:28px}}
+.vl{list-style:none;display:grid;gap:7px;margin:0 auto;max-width:380px}.vl li{display:flex;gap:10px;align-items:center;font:600 15px/1.3 Montserrat}.vl svg{flex:none}
+
+.pr{text-align:center;margin-top:14px}.pr1{display:flex;gap:8px;justify-content:center;align-items:center}.pr1 s{color:#777;font:700 18px Montserrat}.save{background:#ff4d4d;color:#fff;font:900 11px Montserrat;letter-spacing:.06em;padding:4px 8px;border-radius:999px}.pr2{font:900 46px/1 Montserrat;letter-spacing:-.04em;margin:2px 0}.pr small{color:var(--mut);font-size:12.5px}
+.buybtn{width:100%;margin-top:14px;min-height:58px;font-size:17px;animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(47,201,154,.12),0 12px 34px -12px rgba(47,201,154,.9)}}
+.trust{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:10px;color:#cfcfcf;font:700 12px Montserrat}
+.bon{margin:14px auto 0;max-width:420px;border-radius:16px;padding:12px 14px;background:linear-gradient(135deg,rgba(47,201,154,.22),rgba(47,201,154,.06));border:1px solid rgba(47,201,154,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
+.bh{display:flex;align-items:center;gap:8px;margin-bottom:6px}.bh b{font:900 13px Montserrat;letter-spacing:.08em;color:#eafff7}.bh .incl{margin-left:auto;background:var(--g);color:var(--gt);font:900 10px Montserrat;letter-spacing:.08em;padding:3px 8px;border-radius:999px}.gift{font-size:18px}
+.br{display:flex;align-items:center;justify-content:space-between;padding:6px 0;border-top:1px solid rgba(255,255,255,.08);font:600 14px Montserrat}.br em{font-style:normal;font:900 11px Montserrat;color:var(--g);letter-spacing:.08em}
+.anim .val{transition:stroke-dashoffset 1.6s cubic-bezier(.2,.8,.2,1)}.anim .val2{transition:stroke-dashoffset 1.6s cubic-bezier(.2,.8,.2,1)}.cols em{transition:height 1.2s cubic-bezier(.2,.8,.2,1)}.bar u{transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+</style><style>.cx{margin-top:12px;text-align:left}.cxb{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);color:#fafafa;border-radius:14px;padding:12px 14px;font:700 14px Montserrat,sans-serif;cursor:pointer}
+.cxb .l{display:flex;flex-direction:column;align-items:flex-start;gap:6px;text-align:left}.cxb .tg{font:800 10.5px Montserrat;color:#06130e;background:#2fc99a;border-radius:999px;padding:4px 8px;white-space:nowrap}
+.cxb .sw{width:38px;height:22px;border-radius:999px;background:rgba(255,255,255,.15);position:relative;flex:none;transition:.2s}.cxb .sw:after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:.2s}
+.cx.on .sw{background:#2fc99a}.cx.on .sw:after{left:19px}
+.cxp{display:none;margin-top:10px;border:1px solid rgba(47,201,154,.45);background:rgba(47,201,154,.07);border-radius:14px;padding:14px;font-size:13.5px;line-height:1.5}.cx.on .cxp{display:block}
+.cxp b{color:#2fc99a}.cxw{display:flex;gap:8px;margin:8px 0;align-items:center}.cxw code{flex:1;min-width:0;overflow-wrap:anywhere;font:600 12px ui-monospace,monospace;background:rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:9px}
+.cxw button{flex:none;background:#2fc99a;color:#06130e;border:0;border-radius:10px;padding:9px 12px;font:800 12px Montserrat;cursor:pointer}
+.cxp a{display:block;text-align:center;margin-top:10px;background:#2fc99a;color:#06130e;font:800 14px Montserrat;border-radius:999px;padding:12px}<style>html{overflow-x:hidden}.mq{max-width:100%}.lead{font-size:14.5px!important;line-height:1.5;max-width:560px}
+.moh{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:22px;border-radius:24px;overflow:hidden;border:1px solid rgba(47,201,154,.45);background:radial-gradient(520px 260px at 50% 0%,rgba(47,201,154,.16),transparent 70%),#0f1311;box-shadow:0 40px 90px -40px rgba(47,201,154,.6)}
+.moh>img{width:100%;height:100%;min-height:320px;object-fit:cover}.moh .tx{padding:22px}.moh .q{font:800 21px/1.3 Montserrat;margin-top:14px}
+.moh .g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:16px}.moh .g3 div{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:14px;padding:10px}.moh .g3 small{display:block;color:var(--mut);font-size:11px}.moh .g3 b{font:800 15px Montserrat}
+.moh .row{display:flex;align-items:center;gap:12px;margin-top:16px}.moh .row img{width:92px;border-radius:10px;border:1px solid var(--line)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.vs div{border-radius:20px;padding:20px;border:1px solid var(--line);background:var(--card)}.vs .yes{border-color:rgba(47,201,154,.5);background:linear-gradient(180deg,#132019,#0f1210)}.vs h3{font:800 17px Montserrat;margin-bottom:8px}.vs li{list-style:none;padding:7px 0;border-top:1px solid var(--line);font-size:14.5px}.vs li:first-of-type{border-top:0}.vs .no li:before{content:"✕";color:#ff5b6b;font-weight:900;margin-right:10px}.vs .yes li:before{content:"✓";color:var(--g);font-weight:900;margin-right:10px}
+.gsec .gbox{margin-top:0;padding:26px}.gsec .gbox b{font-size:22px}.gsec .gbox .big{display:block;font:900 30px Montserrat;color:var(--g);letter-spacing:-.02em;margin-top:4px}
+@media(max-width:860px){.moh,.vs{grid-template-columns:1fr}.moh>img{min-height:0;max-height:340px}}</style></head><body>
+<div class="ban">🔥 Limited Fast Pass spots each day</div>
+<nav><div class="np"><a class="logo" href="/"><img src="/lightspeed/logo.jpg" alt=""><span>Rapid<b>Pass</b></span></a></div></nav>
+<main class="w">
+<div class="hero1">
+ <h1>We pass your challenge.<br><span class="g">In under 24 hours.</span></h1>
+ <p class="lead">Get your Prime challenge, send us your credentials and our team passes it inside 24 hours. Not passed? Full refund + $500.</p>
+ <div class="vsl"><video src="/img/fp_film.mp4" poster="/img/fp_film.jpg" controls playsinline preload="metadata"></video></div>
+ <div class="logos"><small>Fast Pass runs on</small><img src="/am/prime.png" alt="Prime Funding" style="height:28px"></div>
+ <a class="btn" href="#buy" style="margin-top:14px;min-width:260px">Get Fast Pass →</a>
 </div>
 </main>
-<footer><div class="w"><a href="#" class="logo" style="font-size:18px"><img src="img/logo.png" alt="" style="width:26px;height:26px"><span class="brand">Rapid<b>Pass</b></span></a>
-<div class="fl"><a href="/trophy/">Trophy Room</a><a href="/terms/">Terms of Service</a><a href="/privacy/">Privacy Policy</a><a href="https://t.me/fundedrapidpass" target="_blank" rel="noopener">Fast Pass channel</a><a href="https://t.me/therapidpassea" target="_blank" rel="noopener">EA channel</a></div>
-<p>Firm names and certificates are shown to illustrate client results. Trading involves risk, and most retail traders lose money; past results don't guarantee future results. Guarantees apply as set out in our <a href="/terms/" style="text-decoration:underline">Terms of Service</a>. SMC Edge trades and the EA are tools for educational purposes, not financial advice.</p><p style="margin-top:8px">© 2026 RapidPass</p></div></footer>
-<div class="mbar"><a class="btn" id="mb" href="https://t.me/m/EtgxRSD2ODk0" target="_blank" rel="noopener">Pass my challenge →</a></div>
-<script>
-var L={fp:['https://t.me/m/EtgxRSD2ODk0','Pass my challenge →'],ea:['https://t.me/m/2w9Om65SYzM0','Claim my EA →']};
-window.TBF=document.getElementById('tb').innerHTML;function go(p,scroll){document.body.className=p;document.querySelectorAll('.portal').forEach(function(e){e.classList.toggle('on',e.id==='p-'+p)});
-var TB={fp:window.TBF,ea:'<span class="dk">Runs on FTMO & the top firms · </span>Set up with you <b>1:1</b> · support until your first <b>$5K</b>'};document.getElementById('tb').innerHTML=TB[p];var SM={fp:['Message us to get started','We pass your Prime challenge in 24h'],ea:['Message us to claim your EA','Our EA trades FTMO & other firms']};document.querySelectorAll('.door').forEach(function(d){var k=d.dataset.door;d.querySelector('small').textContent=k===p?SM[k][0]:SM[k][1];d.classList.toggle('cur',k===p)});document.querySelectorAll('.brand').forEach(function(b){b.innerHTML=p==='ea'?'Rapid<b>EA</b>':'Rapid<b>Pass</b>'});document.title=p==='ea'?'RapidEA: our EA trades your prop firm account on autopilot':'RapidPass: your prop challenge passed in 24 hours';
-var mb=document.getElementById('mb'),nc=document.getElementById('ncta');mb.href=nc.href=L[p][0];mb.textContent=L[p][1];
-try{history.replaceState(null,'','#'+(p==='ea'?'ea':'fastpass'))}catch(e){}if(scroll)window.scrollTo({top:0,behavior:'smooth'})}
-document.querySelectorAll('.door').forEach(function(e){e.addEventListener('click',function(){var d=e.dataset.door;if(d===document.body.className){window.open(L[d][0],'_blank')}else{go(d,true)}})});
-go(location.hash==='#ea'?'ea':'fp',false);
-</script></body></html>
+<section style="padding-top:26px"><div class="w"><div class="k">Real results</div><h2>Passed. <span class="g">Then paid.</span></h2><p class="sub">Pass emails, certificates and messages from Fast Pass clients.</p></div>
+ <div class="mq "><div class="tr"><img src="/img/pass_000.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/pay_000.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/conv_000.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/pass_001.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/pay_002.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/s_ftmo-kayzee-14201.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/pass_002.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/conv_001.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/pay_004.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/pass_004.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/s_cert-ftmo-hashir-zaman-1.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/conv_002.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/pay_006.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/pass_005.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/s_ftmo-bumba-6294.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/conv_003.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/pay_009.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/s_cert-alpha-capital-ishaq.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/pass_000.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/pay_000.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/conv_000.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/pass_001.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/pay_002.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/s_ftmo-kayzee-14201.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/pass_002.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/conv_001.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/pay_004.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/pass_004.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/s_cert-ftmo-hashir-zaman-1.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/conv_002.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/pay_006.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/pass_005.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/s_ftmo-bumba-6294.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/conv_003.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/pay_009.jpg" alt="Fast Pass client result" loading="lazy" class="tall"><img src="/img/s_cert-alpha-capital-ishaq.jpg" alt="Fast Pass client result" loading="lazy" class="tall"></div></div>
+ <div class="w two"><a href="/fastpass/results/" class="btn" style="min-height:44px;padding:10px 20px;font-size:14px">See every result →</a></div>
+</section>
+<main class="w">
+<section id="why"><div class="k">Why Fast Pass</div><h2>Stop paying for resets.<br><span class="g">Get funded today.</span></h2>
+ <div class="stats4"><div><b>1,374+</b><span>accounts passed by our team</span></div><div><b>24h</b><span>or a full refund + $500</span></div><div><b>$400K</b><span>biggest account passed</span></div><div><b>0</b><span>trades you have to place yourself</span></div></div>
+ <div class="vs"><div class="no"><h3>Passing it yourself</h3><ul><li>Weeks in front of the charts</li><li>One bad day ends the attempt</li><li>Paying for another challenge after every fail</li></ul></div><div class="yes"><h3>With Fast Pass</h3><ul><li>Passed by our team in under 24 hours</li><li>Not passed? Full refund + $500</li><li>DWY Management included once you're funded</li></ul></div></div>
+</section>
+<section id="how"><div class="k">How it works</div><h2>Credentials to funded.<br><span class="g">Same day.</span></h2>
+ <div class="steps">
+  <div class="st"><div class="n">1</div><h3>Get your Prime challenge</h3><p>Buy it on Prime Funding with code <b>RAPID</b>.</p></div>
+  <div class="st"><div class="n">2</div><h3>Send us your credentials</h3><p>Message <b>@rapidpass</b> on Telegram. We'll take it from there.</p></div>
+  <div class="st"><div class="n">3</div><h3>We pass it</h3><p>Our team trades it inside every rule. Prime emails you: passed.</p></div>
+ </div>
+ <div class="gbox"><svg width="48" height="56" viewBox="0 0 24 28" style="flex:none;filter:drop-shadow(0 8px 18px rgba(47,201,154,.45))"><path d="M12 1 2 5v8c0 6.6 4.3 11.6 10 14 5.7-2.4 10-7.4 10-14V5z" fill="#2fc99a"/><path d="M7.5 14.2l3.2 3.2 6-6.4" fill="none" stroke="#06130e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Backed by our 24h Pass Guarantee</b><p>Not passed within 24 hours of us starting (market hours)? You get a full refund of the pass fee plus $500. <a href="/terms/" style="text-decoration:underline">Terms apply.</a></p></div></div>
+</section>
+<section class="buyx"><div class="card" id="buy">
+ <div class="k" style="text-align:center">What you get</div>
+ <h2 style="margin:2px 0 10px;text-align:center">Get Fast Pass <span class="g">today.</span></h2>
+ <ul class="vl"><li><svg viewBox="0 0 20 20" width="18" height="18"><circle cx="10" cy="10" r="10" fill="#2fc99a"/><path d="M5.8 10.3l2.6 2.6 5.8-5.8" fill="none" stroke="#06130e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Your Prime challenge, passed by our team</span></li><li><svg viewBox="0 0 20 20" width="18" height="18"><circle cx="10" cy="10" r="10" fill="#2fc99a"/><path d="M5.8 10.3l2.6 2.6 5.8-5.8" fill="none" stroke="#06130e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Passed in under 24 hours</span></li><li><svg viewBox="0 0 20 20" width="18" height="18"><circle cx="10" cy="10" r="10" fill="#2fc99a"/><path d="M5.8 10.3l2.6 2.6 5.8-5.8" fill="none" stroke="#06130e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Not passed? Full refund + $500</span></li></ul>
+ <div class="bon"><div class="bh"><span class="gift">🎁</span><b>INCLUDED</b><span class="incl">WITH FAST PASS</span></div>
+ <div class="br"><span>DWY Management for your funded account</span><em>FREE</em></div>
+ <div class="br"><span>Done-for-you management</span><em>OPTIONAL ADD-ON</em></div></div>
+ <a class="btn buybtn" href="https://t.me/m/EtgxRSD2ODk0">Get Fast Pass now →</a>
+ <div class="trust"><span>🛡️ 24h Pass Guarantee</span><span>💬 Real people on Telegram</span></div>
+ <p class="fine" style="margin-top:8px;font-size:10.5px">Fast Pass is for Prime Funding challenges. Get yours with code RAPID, then send us your credentials on Telegram (@rapidpass). Terms apply.</p>
+</div></section>
+<section id="other"><div class="gbox" style="display:block;text-align:center;padding:24px"><b style="font-size:20px">Don't want to trade with Prime?</b><p style="margin:8px 0 14px">Want FTMO, FundedNext, FundingPips or another top firm? Lightspeed is our system that passes your challenge at the top firms.</p><a class="btn" href="/lightspeed/" style="min-height:44px;padding:10px 22px;font-size:14px">Find out more about Lightspeed →</a></div></section>
+<section class="faq" style="padding-top:0"><div class="k">Questions</div><h2>Before you get started</h2>
+ <details><summary>What if you don't pass my challenge?</summary><p>If it's not passed within 24 hours of us starting (market hours), you get a full refund of the pass fee plus $500. Terms apply.</p></details>
+ <details><summary>Which prop firm is Fast Pass for?</summary><p>Prime Funding. Get your challenge there with code RAPID, then send us your credentials. On another firm? See <a href="/lightspeed/" style="color:var(--g)">Lightspeed</a>.</p></details>
+ <details><summary>Do I need any trading experience?</summary><p>No. Our team trades the challenge for you.</p></details>
+ <details><summary>What happens once I'm funded?</summary><p>DWY Management is included with your Fast Pass. If you'd rather we manage the funded account for you, done-for-you management is an optional add-on. You request your payouts yourself.</p></details>
+ <details><summary>Are my credentials safe?</summary><p>We only use them to trade the challenge inside the firm's rules. We never withdraw or change your details.</p></details>
+ <p style="margin:18px 0 0;text-align:center"><a href="https://t.me/m/EtgxRSD2ODk0" style="color:var(--g);font-weight:800">Still got questions? Message us on Telegram →</a></p>
+</section>
+</main>
+<footer>Trading involves risk, and most retail traders lose money; past results don't guarantee future results. We're not affiliated with or endorsed by any prop firm named. Guarantees apply as set out in our <a href="/terms/" style="text-decoration:underline">Terms of Service</a>. <a href="/privacy/" style="text-decoration:underline">Privacy</a>. Shared with the clients' permission.<br>© 2026 RapidPass</footer>
+<div class="sbar"><div class="in"><div class="p"><em>24H PASS GUARANTEE</em>Fast Pass</div><a class="btn" href="#buy">Get Fast Pass →</a></div></div>
+<script>try{const sb=document.querySelector(".sbar"),c=document.querySelector(".buyx .card");new IntersectionObserver(e=>{sb.style.transform=e[0].isIntersecting?"translateY(110%)":"none"},{threshold:.25}).observe(c);sb.style.transition="transform .3s"}catch(e){}</script></body></html>
