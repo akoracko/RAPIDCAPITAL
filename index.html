@@ -133,7 +133,7 @@ footer{color:#6f6f6f;font-size:11.5px;text-align:center;padding:10px 18px 30px;m
 .ofc .lg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0 22px}
 .ofc .lg div{height:58px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);display:grid;place-items:center;padding:0 10px}
 .ofc .lg img{max-height:20px;max-width:100%;object-fit:contain;opacity:.92}.ofc .lg span{font:800 15px Montserrat;color:#e9e9e9}
-</style><style id="rpbg">html,body{background:radial-gradient(120% 55% at 50% 0%,rgba(47,201,154,.22),transparent 60%),linear-gradient(180deg,#0f1714 0%,#0c1311 50%,#0b110f 100%) fixed!important}:root{--card:#141c19;--line:rgba(255,255,255,.1)}nav{background:rgba(12,19,17,.82)!important;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}.st,.gbox,.calc,.vt,details,.ofc,.card{background-color:rgba(22,31,28,.85)!important;border-color:rgba(47,201,154,.18)!important}</style></head><body>
+</style><style>#cpb{flex-wrap:nowrap}#cpb button{flex:1 1 0;min-width:0;padding:11px 2px}</style></head><body>
 <div class="ban">🔥 Limited Fast Pass spots each day</div>
 <nav><div class="np"><a class="logo" href="/"><img src="/lightspeed/logo.jpg" alt=""><span>Rapid<b>Pass</b></span></a></div></nav>
 <main class="w">
@@ -153,13 +153,13 @@ footer{color:#6f6f6f;font-size:11.5px;text-align:center;padding:10px 18px 30px;m
 <main class="w">
 <section id="why"><div class="k">Why Fast Pass</div><h2>Pay once.<br><span class="g">Stop buying the same challenge.</span></h2>
  <p class="sub">One challenge and one Fast Pass fee. We pass it, guaranteed, so you're not paying for challenge after challenge.</p>
- <div class="vt"><div class="r h"><div></div><div>Trading it yourself*</div><div>RapidPass Fast Pass</div></div><div class="r"><div>Challenges failed</div><div><b>87.6%</b></div><div><b>0%</b><small>passed or refund + $500</small></div></div><div class="r"><div>Never reach a payout</div><div><b>96%</b></div><div><b>DWY</b><small>Management included</small></div></div><div class="r"><div>What you pay</div><div>Buy again after every fail</div><div><b>Once</b><small>one challenge, one fee</small></div></div><div class="r"><div>Time to funded</div><div>Weeks of charts</div><div><b>&lt;24h</b></div></div><div class="r"><div>Most likely result</div><div><b>$0</b><small>thousands lost on fees</small></div><div><b>Funded</b><small>today</small></div></div></div>
+ <div class="vt"><div class="r h"><div></div><div>Trading it yourself*</div><div>RapidPass Fast Pass</div></div><div class="r"><div>Your challenge</div><div><b>87.6%</b><small>fail</small></div><div><b>100%</b><small>passed or refund + $500</small></div></div><div class="r"><div>Getting paid</div><div><b>96%</b><small>never reach a payout</small></div><div><b>DWY</b><small>Management included</small></div></div><div class="r"><div>What you pay</div><div>Buy again after every fail</div><div><b>Once</b><small>one challenge, one fee</small></div></div><div class="r"><div>Time to funded</div><div>Weeks of charts</div><div><b>&lt;24h</b></div></div><div class="r"><div>Most likely result</div><div><b>$0</b><small>thousands lost on fees</small></div><div><b>Funded</b><small>today</small></div></div></div>
  <p class="fp2">*Topstep's own published 2024 Trader Performance Statistics: 12.4% of Trading Combines passed (87.6% failed); 28.3% of traders at the Funded Level got a payout. 12.4% × 28.3% ≈ 3.5% of combines lead to a payout. Shown as a published benchmark, not as other firms' figures.</p>
 </section>
 <script>(function(){const A=(el,to,fmt)=>{const fr=el._v||0,st=performance.now();el._v=to;(function f(n){const p=Math.min(1,(n-st)/600),v=fr+(to-fr)*(1-Math.pow(1-p,3));el.textContent=fmt(v);if(p<1)requestAnimationFrame(f)})(st)};window.__calcFx=A})()</script><section id="calc"><div class="k">Run the numbers</div><h2>Pay once.<br><span class="g">See what it's worth.</span></h2>
  <div class="calc" id="cc">
   <label>Your Prime account size</label><div class="sz"></div>
-  <label>Example profit on the funded account: <b id="cpv" style="color:#fff">4%</b></label><input type="range" id="cp" min="1" max="10" step="1" value="4">
+  <label>Example profit on the funded account: <b id="cpv" style="color:#fff">4%</b></label><div class="sz" id="cpb"></div><input type="hidden" id="cp" value="4">
   <div class="ln"><span>Prime challenge (code RAPID)</span><b id="c1"></b></div>
   <div class="ln"><span>Fast Pass fee</span><b>$250</b></div>
   <div class="ln"><span>Total you pay, once</span><b id="c2"></b></div>
@@ -171,7 +171,7 @@ footer{color:#6f6f6f;font-size:11.5px;text-align:center;padding:10px 18px 30px;m
 Object.keys(P).forEach(s=>{const b=document.createElement('button');b.type='button';b.textContent=s;b.onclick=()=>{k=s;r()};z.appendChild(b)});
 function r(){[...z.children].forEach(b=>b.classList.toggle('on',b.textContent==k));const p=+document.getElementById('cp').value,[a,c]=P[k],t=c+F,pay=a*p/100*.9;
 document.getElementById('cpv').textContent=p+'%';c1.textContent=f(c);c2.textContent=f(t);c3.textContent=f(pay);__calcFx(c4,pay-t,v=>(v<0?'-':'+')+f(Math.abs(v)));__calcFx(c5,pay/t,v=>v.toFixed(1)+'x');const m=Math.max(pay,t);bc.style.width=(t/m*100*.7)+'%';bp.style.width=(pay/m*100*.7)+'%';bce.textContent=f(t);bpe.textContent=f(pay)}
-document.getElementById('cp').oninput=r;r()})()</script>
+[2,4,6,8,10].forEach(v=>{const b=document.createElement('button');b.type='button';b.textContent=v+'%';b.onclick=()=>{document.getElementById('cp').value=v;r()};cpb.appendChild(b)});const _r=r;r=function(){_r();[...cpb.children].forEach(b=>b.classList.toggle('on',b.textContent==document.getElementById('cp').value+'%'))};r()})()</script>
 </section>
 <section id="how"><div class="k">How it works</div><h2>Credentials to funded.<br><span class="g">Same day.</span></h2>
  <div class="steps">
