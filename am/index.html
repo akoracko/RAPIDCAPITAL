@@ -134,7 +134,13 @@ footer{color:#6f6f6f;font-size:11.5px;text-align:center;padding:10px 18px 30px;m
 .ofc .lg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0 22px}
 .ofc .lg div{height:58px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);display:grid;place-items:center;padding:0 10px}
 .ofc .lg img{max-height:20px;max-width:100%;object-fit:contain;opacity:.92}.ofc .lg span{font:800 15px Montserrat;color:#e9e9e9}
-</style><style id="rpbg">html,body{background:radial-gradient(120% 55% at 50% 0%,rgba(47,201,154,.22),transparent 60%),linear-gradient(180deg,#0f1714 0%,#0c1311 50%,#0b110f 100%) fixed!important}:root{--card:#141c19;--line:rgba(255,255,255,.1)}nav{background:rgba(12,19,17,.82)!important;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}.st,.gbox,.calc,.vt,details,.ofc,.card{background-color:rgba(22,31,28,.85)!important;border-color:rgba(47,201,154,.18)!important}</style></head><body>
+</style><style>
+.rng{position:relative;margin:12px 0 18px}
+.rng input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:10px;border-radius:999px;margin:0;background:linear-gradient(90deg,#2fc99a var(--p,33%),rgba(255,255,255,.12) var(--p,33%));outline:none;accent-color:auto}
+.rng input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:#fff;border:4px solid #2fc99a;box-shadow:0 2px 10px rgba(0,0,0,.5);cursor:pointer}
+.rng input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#fff;border:4px solid #2fc99a;cursor:pointer}
+.rng .tk{display:flex;justify-content:space-between;margin-top:8px;font:700 11px Montserrat;color:#7c7c7c}
+</style></head><body>
 <div class="ban">🔥 LIMITED-TIME DISCOUNT: <s>$1,500</s> $750</div>
 <nav><div class="np"><a class="logo" href="/"><img src="logo.jpg" alt=""><span>Rapid<b>Pass</b></span></a></div></nav>
 <main class="w">
@@ -151,13 +157,13 @@ footer{color:#6f6f6f;font-size:11.5px;text-align:center;padding:10px 18px 30px;m
  <div class="w two"><a href="/am/results/" class="btn" style="min-height:44px;padding:10px 20px;font-size:14px">See more results →</a></div>
 </section>
 <main class="w"><section id="why"><div class="k">Why Account Management</div><h2>Keep your account.<br><span class="g">Keep getting paid.</span></h2>
- <div class="vt"><div class="r h"><div></div><div>Managing it yourself*</div><div>Account Management</div></div><div class="r"><div>Funded traders never paid</div><div><b>71.7%</b></div><div><b>350+</b><small>client payouts on Prime</small></div></div><div class="r"><div>Trades you place</div><div>Every one</div><div><b>0</b><small>our system trades it</small></div></div><div class="r"><div>One bad day</div><div>Account gone</div><div><b>Firm rules</b><small>built into every trade</small></div></div><div class="r"><div>Track record</div><div>None</div><div><b>+61.9%</b><small>on funded accounts since Jul 2023</small></div></div><div class="r"><div>Most likely return</div><div><b>0x</b></div><div><b>4.8x</b><small>example: 100K at 4%, below</small></div></div></div>
+ <div class="vt"><div class="r h"><div></div><div>Managing it yourself*</div><div>Account Management</div></div><div class="r"><div>Getting paid</div><div><b>71.7%</b><small>of funded traders never paid</small></div><div><b>350+</b><small>client payouts on Prime</small></div></div><div class="r"><div>Trades you place</div><div>Every one</div><div><b>0</b><small>our system trades it</small></div></div><div class="r"><div>One bad day</div><div>Account gone</div><div><b>Firm rules</b><small>built into every trade</small></div></div><div class="r"><div>Track record</div><div>None</div><div><b>+61.9%</b><small>on funded accounts since Jul 2023</small></div></div><div class="r"><div>Your return</div><div><b>0x</b><small>most likely</small></div><div><b>4.8x</b><small>example: 100K at 4%, below</small></div></div></div>
  <p class="fp2">*Topstep's own published 2024 Trader Performance Statistics: 12.4% of Trading Combines passed (87.6% failed); 28.3% of traders at the Funded Level got a payout. 12.4% × 28.3% ≈ 3.5% of combines lead to a payout. Shown as a published benchmark, not as other firms' figures.</p>
 </section>
 <script>(function(){const A=(el,to,fmt)=>{const fr=el._v||0,st=performance.now();el._v=to;(function f(n){const p=Math.min(1,(n-st)/600),v=fr+(to-fr)*(1-Math.pow(1-p,3));el.textContent=fmt(v);if(p<1)requestAnimationFrame(f)})(st)};window.__calcFx=A})()</script><section id="calc"><div class="k">Run the numbers</div><h2>One fee.<br><span class="g">See your return.</span></h2>
  <div class="calc" id="cc">
   <label>Your funded account size</label><div class="sz"></div>
-  <label>Example profit on the funded account: <b id="cpv" style="color:#fff">4%</b></label><input type="range" id="cp" min="1" max="10" step="1" value="4">
+  <label>Example profit on the funded account: <b id="cpv" style="color:#fff">4%</b></label><div class="rng"><input type="range" id="cp" min="1" max="10" step="1" value="4" aria-label="Example profit %"><div class="tk"><span>1%</span><span>4%</span><span>7%</span><span>10%</span></div></div>
   <div class="ln"><span>Example payout (90% split)</span><b id="c3" style="color:var(--g)"></b></div>
   <div class="ln"><span>Account Management, one-time</span><b>$750</b></div>
   <div class="hero"><small>Your take-home</small><b id="c4">$0</b><span class="roi"><span id="c5">0x</span> return on investment</span></div><div class="bars"><div class="c"><span>You pay</span><i id="bc"></i><em id="bce"></em></div><div class="p"><span>Payout</span><i id="bp"></i><em id="bpe"></em></div></div>
@@ -167,7 +173,7 @@ footer{color:#6f6f6f;font-size:11.5px;text-align:center;padding:10px 18px 30px;m
 Object.keys(P).forEach(s=>{const b=document.createElement('button');b.type='button';b.textContent=s;b.onclick=()=>{k=s;r()};z.appendChild(b)});
 function r(){[...z.children].forEach(b=>b.classList.toggle('on',b.textContent==k));const p=+document.getElementById('cp').value,pay=P[k]*p/100*.9;
 document.getElementById('cpv').textContent=p+'%';c3.textContent=f(pay);__calcFx(c4,pay-F,v=>(v<0?'-$':'+$')+Math.abs(Math.round(v)).toLocaleString('en-US'));__calcFx(c5,pay/F,v=>v.toFixed(1)+'x');const m=Math.max(pay,F);bc.style.width=(F/m*100*.7)+'%';bp.style.width=(pay/m*100*.7)+'%';bce.textContent=f(F);bpe.textContent=f(pay)}
-document.getElementById('cp').oninput=r;r()})()</script>
+const cp=document.getElementById('cp');cp.oninput=()=>{cp.style.setProperty('--p',((cp.value-1)/9*100)+'%');r()};cp.oninput()})()</script>
 </section><section id="perf"><div class="k">Management portfolio performance</div><h2>The track record.<br><span class="g">Every challenge since July 2023.</span></h2>
  <div class="rings"><div class="rg"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="trk"/><circle cx="60" cy="60" r="52" class="val" stroke-dasharray="326.7" stroke-dashoffset="29.4"/></svg><b>91%</b><span>Challenges passed</span><small>4,460 challenges</small></div><div class="rg"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="trk"/><circle cx="60" cy="60" r="52" class="val" stroke-dasharray="326.7" stroke-dashoffset="35.9"/></svg><b>89%</b><span>Got funded</span><small>passed Phase 1 + 2</small></div><div class="rg"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" class="trk"/><circle cx="60" cy="60" r="52" class="val" stroke-dasharray="326.7" stroke-dashoffset="0.0"/></svg><b>100%</b><span>Passed in 2026</span><small>231 of 231</small></div></div>
  <div class="pf">
