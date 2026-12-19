@@ -1,0 +1,373 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The SMC Trading eBook | RapidPass</title><link rel="icon" href="/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07120f;--card:#0d1c18;--line:#1b3530;--teal:#3fd6b5;--txt:#c9ddd7;--dim:#8fb3aa;--red:#ff6b6e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font:400 16px/1.65 Montserrat,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+b{color:#fff;font-weight:700}em{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:var(--teal)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.top{display:flex;align-items:center;gap:10px;padding:18px 20px;max-width:760px;margin:0 auto}
+.top img{height:28px}.top span{font-weight:700;color:#fff;letter-spacing:.02em}
+.hero{padding:56px 0 40px;border-bottom:1px solid var(--line);background:radial-gradient(600px 300px at 85% 10%,rgba(63,214,181,.14),transparent 70%)}
+.hero .eyebrow{margin-bottom:14px}
+.hero h1{font:800 clamp(40px,9vw,64px)/1.02 Montserrat,sans-serif;color:#fff;margin:0 0 18px;letter-spacing:-.02em}
+.hero h1 em{font-size:1.08em}
+.hero p{font-size:17px;max-width:560px;margin:0 0 22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:6px 12px;font-size:13px;font-weight:600;color:#fff}
+.pg{padding:44px 0 8px;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--teal)}
+h2{font:800 clamp(30px,6.5vw,42px)/1.1 Montserrat,sans-serif;color:#fff;margin:8px 0 18px;letter-spacing:-.015em}
+h2 em{font-size:1.1em}
+h3{font-size:17px;color:#fff;margin:0 0 10px}
+p{margin:0 0 14px}
+.cap{font-size:13px;color:var(--dim);margin-top:-6px}
+figure{margin:18px 0 14px}figure img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 18px 6px;margin:16px 0}
+.box.key{border-color:rgba(63,214,181,.45);background:linear-gradient(180deg,rgba(63,214,181,.08),var(--card))}
+.box.mistake{border-color:rgba(255,107,110,.4);background:linear-gradient(180deg,rgba(255,107,110,.09),var(--card))}
+.lab{font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+.mistake .lab{color:var(--red)}
+ol,ul{margin:0 0 14px;padding-left:0;list-style:none;counter-reset:n}
+ol li,ul li{position:relative;padding-left:36px;margin-bottom:10px}
+ol li:before{counter-increment:n;content:counter(n);position:absolute;left:0;top:2px;width:24px;height:24px;border-radius:50%;background:var(--teal);color:#04201a;font:800 12px/24px Montserrat;text-align:center}
+ul li:before{content:"";position:absolute;left:10px;top:11px;width:7px;height:7px;border-radius:50%;background:var(--teal)}
+table{width:100%;border-collapse:collapse;margin:0 0 14px;font-size:15px}
+td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:first-child td{color:#fff}
+.part{font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--teal);margin:0 0 8px}
+.toc{display:grid;gap:14px}.tocp{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 16px 8px}
+.tocp a{display:flex;gap:12px;color:#fff;text-decoration:none;padding:8px 0;border-top:1px solid var(--line);font-weight:600;font-size:15px}
+.tocp a span{color:var(--teal);min-width:22px;font-weight:800}
+.sessions{display:grid;gap:8px;margin:16px 0}
+.sess{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.sess b{display:block;text-transform:uppercase;font-size:13px;letter-spacing:.08em}.sess span{font-size:13px;color:var(--teal);font-weight:600}
+.sess p{margin:0;font-size:14px}.sess.hot{border-color:rgba(63,214,181,.5)}.sess.off{border-color:rgba(255,107,110,.4)}.sess.off span{color:var(--red)}
+@media(max-width:520px){.sess{grid-template-columns:1fr;gap:4px}}
+.glossary{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+.gl{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:14px}.gl b{display:block;color:var(--teal);font-size:15px;margin-bottom:4px}
+@media(max-width:560px){.glossary{grid-template-columns:1fr}}
+.cta{margin:40px 0;padding:26px 22px;border-radius:18px;border:1px solid rgba(63,214,181,.5);background:linear-gradient(180deg,rgba(63,214,181,.12),var(--card));text-align:center}
+.cta h3{font-size:22px}.cta a{display:inline-block;margin-top:8px;background:var(--teal);color:#04201a;font-weight:800;text-decoration:none;padding:14px 22px;border-radius:12px}
+.foot{font-size:12px;color:var(--dim);padding:20px 0 60px}
+</style></head><body>
+<div class="top"><img src="/img/logo.png" alt=""><span>RapidPass</span></div>
+<div class="hero"><div class="wrap"><div class="eyebrow">The SMC Trading eBook</div><h1>Trade like<br><em>smart money.</em></h1>
+<p>Market structure, liquidity, fair value gaps, order blocks, time and the exact model our team uses, explained simply, with the prop-firm rules that keep you funded.</p>
+<div class="chips"><span>25 lessons</span><span>Beginner → funded</span><span>Prop-firm ready</span></div></div></div>
+<div class="wrap">
+<section class="pg" id="p2"><div class="eyebrow">Welcome</div>
+<h2>Read this <em>first.</em></h2>
+<p>This eBook teaches you <b>Smart Money Concepts (SMC)</b>: a way of reading price that focuses on where the big orders sit, where stop losses are resting, and the times of day when price actually moves.</p>
+<p>It is written for prop-firm traders. Every lesson ends with what it means for a funded account, because a strategy that breaks your firm&#x27;s rules is worth nothing.</p>
+<div class="box card"><h3>How to use this eBook</h3>
+<p>Read it in order. Each lesson builds on the one before. After each lesson, open a chart and find <b>three real examples</b> of the concept before moving on. Use the checklist in Lesson 19 on every trade until it becomes automatic. Watch the live trades in <b>Free Signals</b>, our team&#x27;s live trade room, and match each one to the concepts in this eBook.</p></div>
+<div class="box card"><h3>What SMC is (and isn&#x27;t)</h3>
+<p>SMC is a framework, not a magic indicator. It gives you <b>context</b> (where price is likely to go) and <b>timing</b> (when and where to enter). Nothing in trading wins every time, so the second half of this eBook is about risk: how to lose small, win bigger, and stay inside the rules.</p></div>
+<div class="box key"><div class="lab">Key point</div>
+<p>You don&#x27;t need to learn every concept on the internet. Four ideas do most of the work: <b>structure,</b> <b>liquidity, imbalance and time.</b> Master those and the rest is detail.</p></div></section>
+<section class="pg" id="p3"><div class="eyebrow">Contents</div><h2>What you'll <em>learn.</em></h2><div class="toc"><div class="tocp"><div class="part">How price moves</div><a href="#p4"><span>1</span>The two things price does</a><a href="#p5"><span>2</span>Market structure</a><a href="#p6"><span>3</span>Market structure shift & displacement</a><a href="#p7"><span>4</span>Where the liquidity is</a><a href="#p8"><span>5</span>Sweeps & inducement</a></div><div class="tocp"><div class="part">Where to enter</div><a href="#p9"><span>6</span>Fair value gaps</a><a href="#p10"><span>7</span>Inversion FVGs</a><a href="#p11"><span>8</span>Order blocks & breakers</a><a href="#p12"><span>9</span>Premium, discount & OTE</a></div><div class="tocp"><div class="part">When to trade</div><a href="#p13"><span>10</span>Sessions & killzones</a><a href="#p14"><span>11</span>Power of 3 & the Judas swing</a><a href="#p15"><span>12</span>Daily bias & the draw on liquidity</a><a href="#p16"><span>13</span>SMT divergence & CISD</a><a href="#p17"><span>14</span>Top-down analysis</a></div><div class="tocp"><div class="part">The strategy</div><a href="#p18"><span>15</span>The RapidPass model</a><a href="#p19"><span>16</span>The model, step by step</a><a href="#p20"><span>17</span>The Silver Bullet</a><a href="#p21"><span>18</span>A full trade, start to finish</a><a href="#p22"><span>19</span>The pre-trade checklist</a></div><div class="tocp"><div class="part">Staying funded</div><a href="#p23"><span>20</span>Risk management for prop firms</a><a href="#p24"><span>21</span>Rules, news & payouts</a><a href="#p25"><span>22</span>Psychology & routine</a><a href="#p26"><span>23</span>Your trading journal</a><a href="#p27"><span>24</span>Glossary</a><a href="#p28"><span>25</span>Next steps</a></div></div></section>
+<section class="pg" id="p4"><div class="eyebrow">Lesson 1</div>
+<h2>The two things <em>price does.</em></h2>
+<p>Strip away every indicator and price only ever does two things:</p>
+<ol>
+<li>It runs to <b>external liquidity (ERL)</b>: an old high or low where stop losses and breakout orders are waiting.</li>
+<li>It rebalances <b>internal liquidity (IRL)</b>: a gap left behind by a fast move (a fair value gap).</li>
+</ol>
+<figure><img src="/ebook/img/c04_188.jpg" alt=""></figure>
+<p class="cap">Price fills a gap (IRL), then reaches for the old high (ERL).</p>
+<p>The cycle repeats: after taking an old high or low, price usually seeks a gap. After filling a gap, it seeks the next high or low.</p>
+<div class="box key"><div class="lab">Key point</div>
+<p>Every chart you mark should answer three questions: <b>which liquidity was taken, which gap was</b> <b>used, and which liquidity is next.</b> If your chart has anything else on it, it is probably noise.</p></div></section>
+<section class="pg" id="p5"><div class="eyebrow">Lesson 2</div>
+<h2>Market <em>structure.</em></h2>
+<p>Market structure tells you who is in control. An <b>uptrend</b> makes higher highs (HH) and higher lows (HL). A <b>downtrend</b> makes lower lows (LL) and lower highs (LH).</p>
+<p>When price closes beyond the last high in an uptrend, that is a <b>break of structure (BOS)</b>: confirmation the trend is continuing.</p>
+<figure><img src="/ebook/img/c05_187.jpg" alt=""></figure>
+<p class="cap">Bullish structure: each high is broken (BOS) and each pullback holds above the last low.</p>
+<div class="box card"><h3>The rules</h3>
+<ol>
+<li>Only a <b>candle body close</b> beyond the high/low counts. A wick through and close back inside is a sweep, not a break.</li>
+<li>Use the swings that matter on your timeframe. If you need to zoom in to see it, it is internal structure.</li>
+<li>In an uptrend, the <b>last higher low</b> is the level that must hold. If it breaks, the trend is in question.</li>
+</ol></div>
+<div class="box mistake"><div class="lab">Common mistake</div>
+<p>Labelling every tiny wiggle as structure. Mark only clean swings with at least two or three candles either side.</p></div></section>
+<section class="pg" id="p6"><div class="eyebrow">Lesson 3</div>
+<h2>Market structure shift <em>&amp;</em> <em>displacement.</em></h2>
+<p>A <b>market structure shift (MSS)</b>, also called a change of character (CHoCH), is the first sign a trend is turning. In a downtrend, it happens when price closes above the <b>last lower high</b>.</p>
+<p>The best shifts come with <b>displacement</b>: big, fast candles with small wicks that leave a fair value gap behind. Displacement shows that large orders entered the market, not just a few retail buyers.</p>
+<figure><img src="/ebook/img/c06_239.jpg" alt=""></figure>
+<p class="cap">Liquidity below the lows is swept, then a displacement candle closes above the last lower high (MSS) and leaves an FVG.</p>
+<div class="box card"><h3>A high-quality MSS has</h3>
+<p>A <b>liquidity sweep</b> first (an old low taken) A <b>body close</b> through the last lower high <b>Displacement</b> that leaves a fair value gap It happens at a <b>key time</b> (London or New York)</p></div>
+<div class="box mistake"><div class="lab">Common mistake</div>
+<p>Trading every shift. An MSS with no sweep before it and no displacement is usually just noise inside a range.</p></div></section>
+<section class="pg" id="p7"><div class="eyebrow">Lesson 4</div>
+<h2>Where the <em>liquidity is.</em></h2>
+<p><b>Liquidity</b> means resting orders. Above every obvious high sit buy stops (shorts&#x27; stop losses and breakout buyers). This is <b>buy-side liquidity (BSL)</b>. Below every obvious low sit sell stops: <b>sell-</b> <b>side liquidity (SSL)</b>.</p>
+<p>Large players need that liquidity to fill big positions, so price is drawn towards it like a magnet.</p>
+<figure><img src="/ebook/img/c07_187.jpg" alt=""></figure>
+<p class="cap">Equal highs and equal lows are the most obvious pools of resting orders.</p>
+<div class="box card"><h3>The pools that matter most</h3>
+<p><b>Equal highs / equal lows:</b> two or more highs at the same price <b>Previous day high / low (PDH / PDL)</b> and previous week high / low <b>Session highs / lows:</b> Asia, London and New York <b>Old swing highs / lows</b> that price hasn&#x27;t revisited</p></div>
+<div class="box key"><div class="lab">Key point</div>
+<p>Ask before every trade: <b>where are the stops?</b> If your own stop sits exactly where everyone else&#x27;s does, expect it to be taken.</p></div></section>
+<section class="pg" id="p8"><div class="eyebrow">Lesson 5</div>
+<h2>Sweeps &amp; <em>inducement.</em></h2>
+<p>A <b>liquidity sweep</b> (or <b>turtle soup</b>) is when price trades through an old high or low, triggers the stops, then <b>closes back inside</b>. The stop run fuels the real move in the opposite direction.</p>
+<p><b>Inducement</b> is the bait: an obvious-looking breakout or pullback that pulls traders in early, so their stops become fuel later.</p>
+<figure><img src="/ebook/img/c08_187.jpg" alt=""></figure>
+<p class="cap">Price dips below the old low, takes the sell stops, closes back inside and reverses.</p>
+<div class="box card"><h3>Sweep vs real break</h3>
+<table>
+<tr><td><b>Sweep (reversal likely)</b></td><td><b>Break (continuation likely)</b></td></tr>
+<tr><td>Wick through, body closes back inside</td><td>Body closes beyond the level</td></tr>
+<tr><td>Fast rejection in a few candles</td><td>Price holds beyond and builds</td></tr>
+<tr><td>Opposite-direction displacement follows</td><td>Gaps form in the breakout direction</td></tr>
+</table></div>
+<div class="box key"><div class="lab">Key point</div>
+<p>The best reversals start with a sweep <b>into a higher-timeframe level at a key time</b>. A sweep in the middle of nowhere at lunchtime means little.</p></div></section>
+<section class="pg" id="p9"><div class="eyebrow">Lesson 6</div>
+<h2>Fair value <em>gaps.</em></h2>
+<p>A <b>fair value gap (FVG)</b> is a three-candle pattern where the middle candle moves so fast that the wicks of candles 1 and 3 don&#x27;t overlap. The empty space between them is the gap.</p>
+<p>It shows an <b>imbalance</b>: price moved too fast for both sides to trade. Price often comes back to rebalance it before continuing.</p>
+<figure><img src="/ebook/img/c09_187.jpg" alt=""></figure>
+<p class="cap">Bullish FVG: the gap between candle 1&#x27;s high and candle 3&#x27;s low. Price returns to it, then continues higher.</p>
+<div class="box card"><h3>Trading an FVG</h3>
+<ol>
+<li>Only use FVGs created by <b>displacement</b> after a sweep or MSS.</li>
+<li>Entry: when price returns into the gap. The <b>consequent encroachment (CE)</b>, the 50% of the gap, is a common entry.</li>
+<li>Stop: beyond the swing that created the gap.</li>
+<li>If price <b>closes through</b> the whole gap, the FVG has failed (see Lesson 7).</li>
+</ol></div>
+<div class="box mistake"><div class="lab">Common mistake</div>
+<p>Marking every gap on the chart. A gap in a slow, choppy move has no meaning. Gaps from displacement do.</p></div></section>
+<section class="pg" id="p10"><div class="eyebrow">Lesson 7</div>
+<h2>Inversion <em>FVGs.</em></h2>
+<p>When price <b>closes completely through</b> a fair value gap, the gap flips. A bearish FVG that is closed through becomes support. This is an <b>inversion FVG (IFVG)</b>.</p>
+<p>IFVGs are one of the cleanest entries after a sweep, because the inversion itself confirms that the other side has taken control.</p>
+<figure><img src="/ebook/img/c10_187.jpg" alt=""></figure>
+<p class="cap">Sell-side liquidity is swept, price closes up through the bearish FVG, then retests it as support.</p>
+<div class="box card"><h3>IFVG entry rules</h3>
+<ol>
+<li>A liquidity sweep happens first (old low or session low).</li>
+<li>Price <b>closes a body through</b> the FVG that was formed by the leg into the sweep.</li>
+<li>Enter on the retest of the inverted gap, or on the close through it for an aggressive entry.</li>
+<li>Stop below the sweep low. Target the next opposite liquidity.</li>
+</ol></div>
+<div class="box key"><div class="lab">Key point</div>
+<p>Look for the IFVG on the 1–5 minute chart inside a higher-timeframe level. The higher-timeframe level is the <b>where</b>; the IFVG is the <b>when</b>.</p></div></section>
+<section class="pg" id="p11"><div class="eyebrow">Lesson 8</div>
+<h2>Order blocks <em>&amp; breakers.</em></h2>
+<p>An <b>order block (OB)</b> is the last opposite-colour candle before a displacement move. In a bullish move, it is the last down-close candle before price shoots up. It marks where large buy orders were placed.</p>
+<p>A <b>breaker block</b> is an order block that failed: price broke through it after sweeping liquidity, and it now acts as support or resistance from the other side.</p>
+<figure><img src="/ebook/img/c11_205.jpg" alt=""></figure>
+<p class="cap">Bullish order block: the last down-close candle before displacement. Price returns to it and holds.</p>
+<div class="box card"><h3>What makes an order block valid</h3>
+<p>It caused <b>displacement</b> and a break of structure It left a <b>fair value gap</b> next to it It sits in <b>discount</b> (for longs) or premium (for shorts) It took liquidity before it formed</p></div>
+<div class="box mistake"><div class="lab">Common mistake</div>
+<p>Treating every candle before a move as an order block. No displacement and no break of structure means no order block.</p></div></section>
+<section class="pg" id="p12"><div class="eyebrow">Lesson 9</div>
+<h2>Premium, discount <em>&amp; OTE.</em></h2>
+<p>Draw a Fibonacci from a swing low to a swing high. The <b>50% level</b> is equilibrium. Above it is <b>premium</b> (expensive). Below it is <b>discount</b> (cheap).</p>
+<p>Smart money buys at a discount and sells at a premium. So in a bullish market you only look for longs <b>below 50%</b> of the current range.</p>
+<figure><img src="/ebook/img/c12_187.jpg" alt=""></figure>
+<p class="cap">Buy below equilibrium, ideally in the optimal trade entry (OTE) zone around the 62–79% retracement.</p>
+<div class="box card"><h3>The OTE zone</h3>
+<p>The <b>optimal trade entry (OTE)</b> is the 62%–79% retracement, with 70.5% as the sweet spot. The best entries line up an OTE with an FVG or order block in the same area. That overlap is your point of interest (POI).</p></div>
+<div class="box key"><div class="lab">Key point</div>
+<p>Premium and discount stop you from <b>chasing</b>. If price is already in premium, the best long is probably gone. Wait for the next pullback.</p></div></section>
+<section class="pg" id="p13"><div class="eyebrow">Lesson 10</div>
+<h2>Sessions &amp; <em>killzones.</em></h2>
+<p><b>Time matters as much as price.</b> Big moves happen when the big markets open. These windows are called <b>killzones</b>. All times below are New York time (ET).</p><div class="sessions"><div class="sess "><div><b>Asia</b><span>8:00pm – 12:00am</span></div><p>Builds a range. Its high and low become liquidity for London and New York.</p></div><div class="sess "><div><b>London</b><span>2:00am – 5:00am</span></div><p>Often makes the high or low of the day by sweeping Asia&#x27;s range.</p></div><div class="sess hot"><div><b>New York AM</b><span>8:30am – 11:00am</span></div><p>The most volume. Our main trading window, especially 9:30–11:00.</p></div><div class="sess off"><div><b>NY Lunch</b><span>12:00pm – 1:30pm</span></div><p>Choppy and slow. We don&#x27;t trade it.</p></div><div class="sess "><div><b>NY PM</b><span>1:30pm – 4:00pm</span></div><p>Can give a second move. Lower priority.</p></div></div><div class="box card"><h3>Macros: the 20-minute windows</h3>
+<p>Inside the New York session, price often makes its key move in short windows: <b>9:50–10:10</b>, <b>10:50–11:10</b> and the last hour <b>3:15–3:45</b>. Expect a run to liquidity or into a gap during these times.</p></div>
+<div class="box key"><div class="lab">Key point</div>
+<p>A perfect setup outside a killzone is a mediocre setup. A good setup inside one is a great setup. <b>Trade when the market is moving, not when you are free.</b></p></div></section>
+<section class="pg" id="p14"><div class="eyebrow">Lesson 11</div>
+<h2>Power of 3 &amp; <em>the Judas swing.</em></h2>
+<p>Many daily (and hourly) candles form in three phases, known as <b>Power of 3</b> or <b>AMD</b>:</p>
+<ol>
+<li><b>Accumulation:</b> a quiet range near the open.</li>
+<li><b>Manipulation:</b> a fake move the wrong way that sweeps liquidity (the <b>Judas swing</b>).</li>
+<li><b>Distribution:</b> the real move in the true direction.</li>
+</ol>
+<figure><img src="/ebook/img/c14_193.jpg" alt=""></figure>
+<p class="cap">A bullish day: price fakes lower below the open, sweeps the range lows, then expands higher.</p>
+<div class="box card"><h3>How to use it</h3>
+<p>If your bias is <b>bullish</b>, you want to buy <b>below the open</b> after the fake move down. If bearish, sell above the open after the fake move up. The midnight open and the 9:30 open are the reference points.</p></div>
+<div class="box mistake"><div class="lab">Common mistake</div>
+<p>Selling the fake move down because it looks strong. In a bullish bias, a sharp drop into a level at a key time is often the manipulation, not the trend.</p></div></section>
+<section class="pg" id="p15"><div class="eyebrow">Lesson 12</div>
+<h2>Daily bias &amp; the <em>draw on liquidity.</em></h2>
+<p>Before the session, decide your <b>bias</b>: which way price is more likely to go today. Keep it simple with one question:</p>
+<div class="box card"><h3>Is price more likely to reach the previous day&#x27;s high or the</h3>
+<h3>previous day&#x27;s low today?</h3></div>
+<div class="box card"><h3>Answering it</h3>
+<ol>
+<li><b>Trend:</b> if daily structure is bullish, highs keep getting taken. Bearish, lows.</li>
+<li><b>Yesterday&#x27;s close:</b> did yesterday wick above the previous high but <b>close back inside</b>? That failed displacement is bearish: the draw is the low. The opposite is bullish.</li>
+<li><b>Gaps:</b> is there an unfilled daily FVG above or below? Price is often drawn to it.</li>
+<li><b>Levels:</b> is price at a higher-timeframe order block or FVG that could reverse it?</li>
+</ol></div>
+<p>The answer is your <b>draw on liquidity (DOL)</b>: the target for the day. You then only take trades in that direction, and you target that level.</p>
+<div class="box key"><div class="lab">Key point</div>
+<p>No clear answer = no bias = <b>no trade</b>, or half size. Some of the best trading days are the ones you sit out.</p></div></section>
+<section class="pg" id="p16"><div class="eyebrow">Lesson 13</div>
+<h2>SMT divergence <em>&amp; CISD.</em></h2>
+<p><b>SMT divergence</b> compares two related markets, like NASDAQ (NQ) and the S&amp;P 500 (ES), or EURUSD and GBPUSD. When one makes a new high but the other fails to, the move is weak. It&#x27;s a crack in the trend and a strong confirmation for a reversal.</p>
+<figure><img src="/ebook/img/c16_171.jpg" alt=""></figure>
+<div class="box card"><h3>CISD: change in state of delivery</h3>
+<p>A <b>CISD</b> is the moment price closes a body back through the opening price of the series of candles that made the last push. For example, after a run of up-close candles into a high, the first body close <b>below the open of that run</b> shows sellers have taken over. It often comes before the full market structure shift, so it gives an earlier entry.</p></div>
+<div class="box key"><div class="lab">Key point</div>
+<p>SMT and CISD are <b>confirmations</b>, not setups on their own. Use them at a key level, at a key time, after a sweep.</p></div></section>
+<section class="pg" id="p17"><div class="eyebrow">Lesson 14</div>
+<h2>Top-down <em>analysis.</em></h2>
+<p>Every trade is planned from the top down. The higher timeframe tells you <b>where</b> and <b>which</b> <b>way</b>. The lower timeframe tells you <b>when</b>.</p>
+<figure><img src="/ebook/img/c17_147.jpg" alt=""></figure>
+<div class="box card"><h3>Timeframe pairs</h3>
+<table>
+<tr><td><b>If you enter on</b></td><td><b>Take your levels from</b></td></tr>
+<tr><td>1 minute</td><td>15 minute</td></tr>
+<tr><td>5 minute</td><td>1 hour</td></tr>
+<tr><td>15 minute</td><td>4 hour</td></tr>
+<tr><td>1 hour</td><td>Daily</td></tr>
+</table></div>
+<div class="box mistake"><div class="lab">Common mistake</div>
+<p>Starting on the 1-minute chart. Without the higher-timeframe picture, every wiggle looks like a setup.</p></div></section>
+<section class="pg" id="p18"><div class="eyebrow">Lesson 15</div>
+<h2>The RapidPass <em>model.</em></h2>
+<p>This is the model our team builds most trades around. It combines everything so far into one repeatable sequence. We call it the <b>sweep → shift → gap</b> model.</p>
+<figure><img src="/ebook/img/c18_146.jpg" alt=""></figure>
+<p class="cap">Bullish example: London low swept in the NY killzone → displacement and MSS → entry in the FVG → target the buy-side liquidity.</p>
+<figure><img src="/ebook/img/c18_447.jpg" alt=""></figure>
+<div class="box key"><div class="lab">Key point</div>
+<p>Every step must be present. If one is missing, it isn&#x27;t this model, so you don&#x27;t take it. <b>That rule</b> <b>alone will save most traders from most of their losses.</b></p></div></section>
+<section class="pg" id="p19"><div class="eyebrow">Lesson 16</div>
+<h2>The model, <em>step by step.</em></h2>
+<div class="box card"><h3>Before the session (8:00–9:30am ET)</h3>
+<ol>
+<li>Mark PDH, PDL, the weekly open and any open daily FVGs.</li>
+<li>Decide the bias with the Lesson 12 question. Write it down.</li>
+<li>Mark Asia and London highs and lows, and the midnight open.</li>
+<li>Mark the 1H POI that lines up with your bias.</li>
+<li>Check the news calendar. No trades 15 minutes either side of high-impact news.</li>
+</ol></div>
+<div class="box card"><h3>During the killzone (9:30–11:00am ET)</h3>
+<ol>
+<li>Wait for price to <b>sweep</b> a session high or low, ideally into your POI.</li>
+<li>Wait for a <b>body close</b> through the last swing in your bias direction (MSS) or a CISD, with displacement.</li>
+<li>Mark the FVG left by the displacement. Set a limit order at the start of the gap or at its 50%.</li>
+<li>Stop: beyond the sweep high or low. Never move it further away.</li>
+<li>Target: the next opposite liquidity. Take partials at 2R, move the stop to break-even.</li>
+</ol></div>
+<div class="box card"><h3>No trade if…</h3>
+<p>There is no sweep before the shift The move has no displacement or no FVG Price is already in premium (longs) or discount (shorts) It&#x27;s outside the killzone, or news is about to drop You&#x27;ve hit your daily loss limit</p></div></section>
+<section class="pg" id="p20"><div class="eyebrow">Lesson 17</div>
+<h2>The Silver <em>Bullet.</em></h2>
+<p>The Silver Bullet is a simple, time-based model and a great first strategy, because it gives you a fixed window and fixed levels.</p>
+<figure><img src="/ebook/img/c20_146.jpg" alt=""></figure>
+<p class="cap">At 10am mark the 9am hour&#x27;s high and low. One side is raided, then price displaces back and leaves an FVG.</p>
+<div class="box card"><h3>The rules</h3>
+<ol>
+<li>At <b>10:00am ET</b>, mark the high and low of the 9:00am hourly candle.</li>
+<li>Between <b>10:00 and 11:00am</b>, wait for one side to be raided.</li>
+<li>After the raid, wait for displacement back the other way that leaves an <b>FVG</b> on the 1–5 minute chart.</li>
+<li>Enter in the FVG. Stop beyond the raid. Target the opposite side of the 9am range or the next liquidity.</li>
+<li>No setup by 11:00am? <b>No trade.</b></li>
+</ol></div>
+<div class="box mistake"><div class="lab">Common mistake</div>
+<p>Ignoring the daily bias. The Silver Bullet works best when the raid is against the bias and the entry is with it.</p></div></section>
+<section class="pg" id="p21"><div class="eyebrow">Lesson 18</div>
+<h2>A full trade, <em>start to finish.</em></h2>
+<p>Illustrative example of how the model is applied. Not a record of a real trade.</p>
+<figure><img src="/ebook/img/c21_128.jpg" alt=""></figure>
+<p class="cap">NASDAQ, 5-minute. Bullish bias, London low swept at 9:52am, MSS, entry in the FVG, target the previous day high.</p>
+<table>
+<tr><td>8:15am</td><td>Daily bias bullish: yesterday swept the PDL and closed back inside. Draw = PDH.</td></tr>
+<tr><td>8:40am</td><td>1H bullish FVG below London&#x27;s low = our POI. Note the 10:00am news: none.</td></tr>
+<tr><td>9:52am</td><td>Inside the 9:50 macro, price sweeps the London low into the 1H FVG.</td></tr>
+<tr><td>9:58am</td><td>A displacement candle closes above the last lower high (MSS) and leaves a 5m FVG.</td></tr>
+<tr><td>10:03am</td><td>Limit order fills at the FVG. Stop below the sweep low. Risk 0.5% of the account.</td></tr>
+<tr><td>10:41am</td><td>2R reached: half closed, stop to break-even. Rest runs to the PDH at 11:20am.</td></tr>
+</table>
+<div class="box key"><div class="lab">Key point</div>
+<p>Notice what didn&#x27;t happen: no trade before the sweep, no chasing, and no moving the stop. <b>The</b> <b>plan was made before the session; the session only triggered it.</b></p></div></section>
+<section class="pg" id="p22"><div class="eyebrow">Lesson 19</div>
+<h2>The pre-trade <em>checklist.</em></h2>
+<p>Print this or keep it next to your screen. <b>Every box ticked, or no trade.</b></p>
+<div class="box card"><p>Bias written down before the session (PDH or PDL?)</p></div>
+<div class="box card"><p>Price is at a higher-timeframe POI (FVG / OB / breaker)</p></div>
+<div class="box card"><p>It&#x27;s inside a killzone (London or NY AM)</p></div>
+<div class="box card"><p>Liquidity was swept (session high/low, equal highs/lows)</p></div>
+<div class="box card"><p>MSS or CISD with displacement (body close)</p></div>
+<div class="box card"><p>A clean FVG or IFVG to enter from</p></div>
+<div class="box card"><p>Entry is in discount (longs) / premium (shorts)</p></div>
+<div class="box card"><p>Stop beyond the sweep, risk ≤ your plan</p></div>
+<div class="box card"><p>Target is the next opposite liquidity, at least 2R</p></div>
+<div class="box card"><p>No high-impact news in the next 15 minutes</p></div>
+<div class="box card"><p>Daily loss limit not hit, and I&#x27;m calm</p></div>
+<div class="box key"><div class="lab">Why it works</div>
+<p>Most losses don&#x27;t come from a bad strategy. They come from trades that skipped a box. The checklist is the strategy.</p></div></section>
+<section class="pg" id="p23"><div class="eyebrow">Lesson 20</div>
+<h2>Risk management <em>for prop firms.</em></h2>
+<p>A funded account is lost through <b>risk</b>, not through bad entries. Prop firms give you limits; your job is to stay far away from them.</p>
+<div class="box card"><h3>The numbers</h3>
+<table>
+<tr><td><b>Rule</b></td><td><b>Our guideline</b></td></tr>
+<tr><td>Risk per trade</td><td><b>0.25% – 1%</b> of the starting balance</td></tr>
+<tr><td>Max trades per day</td><td><b>2</b> (stop after 2 losses)</td></tr>
+<tr><td>Personal daily loss limit</td><td>Half of the firm&#x27;s daily limit</td></tr>
+<tr><td>Minimum reward</td><td><b>2R</b> (2× what you risk)</td></tr>
+<tr><td>After a losing streak</td><td>Halve your risk until you&#x27;re back at a high</td></tr>
+</table></div>
+<div class="box card"><h3>Position size, the simple way</h3>
+<p><b>Lot size = (account × risk %) ÷ (stop distance × value per point)</b>. Example: a $100,000 account risking 0.5% = $500. If your stop is 20 points on NASDAQ and each point is worth $20 per contract on your platform, you trade $500 ÷ (20 × $20) = <b>1.25 contracts</b>, so round down to 1.</p></div>
+<div class="box card"><h3>Why 2R matters</h3>
+<p>With a 2R target you only need to win <b>more than 1 in 3 trades</b> to grow the account. At 40% wins: 4 wins × 2R − 6 losses × 1R = <b>+2R</b> every 10 trades, before costs.</p></div></section>
+<section class="pg" id="p24"><div class="eyebrow">Lesson 21</div>
+<h2>Rules, news <em>&amp; payouts.</em></h2>
+<div class="box card"><h3>Know your firm&#x27;s rules</h3>
+<p><b>Daily loss limit:</b> is it based on balance or equity? Does it include open trades? <b>Max drawdown:</b> static or trailing? A trailing drawdown follows your profits up. <b>Consistency rules:</b> some firms cap how much of your profit can come from one day. <b>News rules:</b> some firms ban opening or closing trades around high-impact news. <b>Minimum trading days</b> and weekend holding rules.</p></div>
+<div class="box card"><h3>News</h3>
+<p>Check the economic calendar every morning. High-impact events (CPI, NFP, FOMC, rate decisions) move price fast and widen spreads. <b>No new trades 15 minutes before or after</b>, and consider flat or reduced size on those days.</p></div>
+<div class="box card"><h3>Getting paid</h3>
+<p>Know your payout date and the profit you need before it. When you&#x27;re near a payout, <b>reduce risk</b>. Protecting the payout matters more than growing it. Take the payout when it&#x27;s due. A payout in your account is worth more than a bigger number on screen. After a payout, keep the same rules. Don&#x27;t celebrate by sizing up.</p></div></section>
+<section class="pg" id="p25"><div class="eyebrow">Lesson 22</div>
+<h2>Psychology <em>&amp; routine.</em></h2>
+<p>You already know more than enough to be profitable. What usually breaks traders is behaviour: revenge trades, oversizing, and trading out of boredom.</p>
+<div class="box card"><h3>A daily routine</h3>
+<ol>
+<li><b>Before:</b> bias, levels, news, and your max risk for the day. Written down.</li>
+<li><b>During:</b> only the checklist setups, only in the killzone. Set alerts and step away from the screen between them.</li>
+<li><b>After:</b> journal every trade, win or lose, with a screenshot. Then close the charts.</li>
+</ol></div>
+<div class="box card"><h3>Rules for your head</h3>
+<p>Two losses in a day = done for the day. No exceptions. Never add to a losing trade. Never move your stop further away. A missed trade is not a loss. There is always another setup. Judge yourself on <b>following the plan</b>, not on one day&#x27;s result. Losses are a cost of business. Your job is to keep them small.</p></div>
+<div class="box key"><div class="lab">Key point</div>
+<p>Losing trades are normal, even for the best traders. What separates funded traders from everyone else is that <b>their losses are small and planned.</b></p></div></section>
+<section class="pg" id="p26"><div class="eyebrow">Lesson 23</div>
+<h2>Your trading <em>journal.</em></h2>
+<p>Your journal turns trades into data. After 30–50 trades it will show you exactly which setups, times and markets make you money, and which ones don&#x27;t.</p>
+<figure><img src="/ebook/img/c26_145.jpg" alt=""></figure>
+<div class="box card"><h3>Review every Friday</h3>
+<ul><li>Win rate and average R</li><li>Best time window and worst time window</li><li>How many trades broke a checklist rule, and what they cost</li><li>One thing to do better next week</li></ul></div></section>
+<section class="pg" id="p27"><div class="eyebrow">Lesson 24</div>
+<h2>Glossary.</h2>
+<div class="glossary"><div class="gl"><b>BOS</b><span>Break of structure: a body close beyond a swing in the trend&#x27;s direction.</span></div><div class="gl"><b>MSS / CHoCH</b><span>Market structure shift: the first break against the trend.</span></div><div class="gl"><b>BSL / SSL</b><span>Buy-side / sell-side liquidity: stops resting above highs / below lows.</span></div><div class="gl"><b>ERL / IRL</b><span>External (old highs/lows) and internal (gaps) liquidity.</span></div><div class="gl"><b>FVG</b><span>Fair value gap: a 3-candle imbalance.</span></div><div class="gl"><b>CE</b><span>Consequent encroachment: the 50% of a gap.</span></div><div class="gl"><b>IFVG</b><span>Inversion FVG: a gap closed through that flips its role.</span></div><div class="gl"><b>OB</b><span>Order block: last opposite candle before displacement.</span></div><div class="gl"><b>Breaker</b><span>A failed order block that flips its role.</span></div><div class="gl"><b>OTE</b><span>Optimal trade entry: the 62–79% retracement.</span></div><div class="gl"><b>PD array</b><span>Any premium/discount level: FVG, OB, breaker, etc.</span></div><div class="gl"><b>POI</b><span>Point of interest: the level you plan to trade from.</span></div><div class="gl"><b>PDH / PDL</b><span>Previous day&#x27;s high / low.</span></div><div class="gl"><b>DOL</b><span>Draw on liquidity: where price is likely heading.</span></div><div class="gl"><b>SMT</b><span>Divergence between two correlated markets.</span></div><div class="gl"><b>CISD</b><span>Change in state of delivery: a body close through the open of the last push.</span></div><div class="gl"><b>AMD / PO3</b><span>Accumulation, manipulation, distribution.</span></div><div class="gl"><b>Killzone</b><span>A high-volume session window.</span></div><div class="gl"><b>Displacement</b><span>Fast, large-bodied candles showing strong orders.</span></div><div class="gl"><b>R</b><span>One unit of risk. 2R = twice what you risked.</span></div></div></section>
+<section class="pg" id="p28"><div class="eyebrow">Lesson 25</div>
+<h2>Next <em>steps.</em></h2>
+<p>You now have the full framework. The fastest way to make it click is to see it applied live, every day.</p>
+<div class="box card"><h3>Use Free Signals alongside this eBook</h3>
+<p>Every trade our team takes in <b>Free Signals</b> uses the concepts in this eBook. For each trade, find the bias, the sweep, the shift and the entry on your own chart. Turn notifications on, take trades on time, and risk the same small amount on every one. Journal them exactly like your own trades (Lesson 23).</p></div>
+<div class="box card"><h3>Your first 30 days</h3>
+<ol>
+<li>Week 1: Lessons 1–9. Mark 3 examples of each concept per day.</li>
+<li>Week 2: Lessons 10–14. Write your bias every morning and check it at the close.</li>
+<li>Week 3: Lessons 15–19. Backtest the model on 30 past days.</li>
+<li>Week 4: Lessons 20–23. Trade it on your account at your smallest risk, checklist every time.</li>
+</ol></div>
+<p class="cap">IMPORTANT: This eBook is educational material only and is not financial advice. Trading involves risk, and you can lose money. Past results, including any examples or results shown by RapidPass or JacobSMC, do not guarantee future results. Always follow your prop firm&#x27;s rules and only risk what you can afford to lose.</p></section>
+<div class="cta"><h3>See it in action, free.</h3><p>Watch our team's trades in Free Signals and match each one to the lessons above.</p><a href="https://t.me/+tgZCqqILr11kNTJk">JOIN THE FREE SIGNALS</a></div>
+<div class="foot">For RapidPass clients. Educational material, not financial advice. Trading involves risk, and you can lose money. Past results do not guarantee future results.</div>
+</div></body></html>
