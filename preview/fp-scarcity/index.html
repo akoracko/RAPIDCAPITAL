@@ -221,30 +221,27 @@ const cp=document.getElementById('cp');cp.oninput=()=>{cp.style.setProperty('--p
 .prow em{font-style:normal;font:900 10px Montserrat;letter-spacing:.12em;color:#06130e;background:#2fc99a;padding:3px 8px;border-radius:999px}
 </style><section id="bonuses" style="text-align:center"><div class="bz"><div class="k">Free bonuses</div><h2>Every Fast Pass comes with<br><span class="g">4 free bonuses.</span></h2><div class="bz4"><div class="bz1"><div class="bzi"><img src="/img/bonus/b0.jpg" alt="" loading="lazy"></div><div class="bzb"><span class="bzt">FREE</span><b>JacobSMC Free Signals</b><span>Our NAS100 + Gold trades, sent to you live on Telegram.</span></div></div><div class="bz1"><div class="bzi"><img src="/img/bonus/b1.jpg" alt="" loading="lazy"></div><div class="bzb"><span class="bzt">FREE</span><b>Members Only Club</b><span>Early access, member discounts and giveaways.</span></div></div><div class="bz1"><div class="bzi"><img src="/img/bonus/b2.jpg" alt="" loading="lazy"></div><div class="bzb"><span class="bzt">FREE</span><b>SMC Trading eBook</b><span>Our full SMC Trading eBook, free.</span></div></div><div class="bz1"><div class="bzi"><img src="/img/bonus/b3.jpg" alt="" loading="lazy"></div><div class="bzb"><span class="bzt">FREE</span><b>50% off your next Fast Pass</b><span>Pass another challenge for half the fee.</span></div></div></div></div></section>
 <style>
-#intake{text-align:center}
-#intake .ik{max-width:760px;margin:26px auto 0;padding:30px 22px;border-radius:26px;border:1px solid rgba(47,201,154,.45);background:radial-gradient(80% 90% at 50% 0,rgba(47,201,154,.22),rgba(47,201,154,.03) 70%),#080d0b;box-shadow:0 0 70px -18px rgba(47,201,154,.55)}
-#intake .big{font:900 clamp(92px,24vw,168px)/.86 Montserrat;letter-spacing:-.06em;color:#2fe0aa;text-shadow:0 0 60px rgba(47,224,170,.65)}
-#intake .cap{font:800 clamp(17px,4.6vw,24px)/1.2 Montserrat;margin-top:10px}
-#intake .tx{color:var(--mut);max-width:480px;margin:14px auto 0;font-size:15.5px;line-height:1.6}
-.cd{display:flex;justify-content:center;gap:10px;margin:22px 0 6px}.cd div{min-width:84px;padding:12px 8px 10px;border-radius:16px;background:linear-gradient(180deg,#10201a,#0a1410);border:1px solid rgba(47,201,154,.4)}
-.cd b{display:block;font:900 34px/1 Montserrat;font-variant-numeric:tabular-nums}.cd small{color:var(--mut);font:700 10.5px Montserrat;letter-spacing:.14em}
-#intake .cl{font:700 13px Montserrat;color:#ff8f8f;letter-spacing:.02em;margin-top:20px}
-#intake .btn{margin-top:20px}
 .ban{font-variant-numeric:tabular-nums}
-.pop{position:fixed;left:14px;right:14px;bottom:96px;z-index:60;max-width:400px;margin:0 auto;padding:18px 18px 16px;border-radius:22px;background:rgba(8,14,12,.97);border:1.5px solid rgba(47,224,170,.65);box-shadow:0 0 60px -8px rgba(47,224,170,.6),0 30px 60px rgba(0,0,0,.7);transform:translateY(30px);opacity:0;pointer-events:none;transition:.4s}
-.pop.on{transform:none;opacity:1;pointer-events:auto}.pop b{display:block;font:900 20px/1.15 Montserrat;letter-spacing:-.02em;padding-right:34px}.pop p{color:#b9c9c3;font-size:14px;margin:8px 0 14px;line-height:1.5}.pop p i{font-style:normal;color:#2fe0aa;font-weight:800;font-variant-numeric:tabular-nums}
+.sc{margin:16px 0 12px;padding:13px 14px 12px;border-radius:16px;border:1.5px solid #ff3b3b;background:radial-gradient(90% 130% at 50% 0,rgba(255,45,45,.26),rgba(255,45,45,.05) 75%),#140808;text-align:center;animation:scg 1.6s ease-in-out infinite}
+@keyframes scg{0%,100%{box-shadow:0 0 18px -6px rgba(255,59,59,.55)}50%{box-shadow:0 0 34px -4px rgba(255,59,59,.95)}}
+.sc .l{display:flex;align-items:center;justify-content:center;gap:8px;font:900 clamp(14.5px,4.1vw,19px)/1.15 Montserrat;letter-spacing:-.01em;color:#fff;white-space:nowrap}.sc .l b{color:#ff4b4b}
+.sc .dot{width:9px;height:9px;border-radius:50%;background:#ff3b3b;animation:scd 1s steps(2,jump-none) infinite;flex:0 0 auto}@keyframes scd{50%{opacity:.25}}
+.sc .pips{display:flex;gap:4px;margin:10px auto 9px;max-width:330px}.sc .pips i{flex:1;height:7px;border-radius:4px;background:rgba(255,255,255,.13)}.sc .pips i.o{background:#ff3b3b;box-shadow:0 0 10px rgba(255,59,59,.9)}
+.sc .c{white-space:nowrap;font:800 clamp(11.5px,3.2vw,12.5px) Montserrat;color:#ffb3b3;letter-spacing:.02em;display:flex;align-items:baseline;justify-content:center;gap:8px}
+.sc .tm,.pop .tm{font:900 clamp(20px,6.2vw,25px)/1 Montserrat;color:#ff3b3b;font-variant-numeric:tabular-nums;letter-spacing:.01em;display:inline-block}
+.tk{animation:tk .45s ease-out}@keyframes tk{0%{color:#fff;transform:scale(1.07);text-shadow:0 0 22px #ff3b3b}100%{color:#ff3b3b;transform:none;text-shadow:0 0 10px rgba(255,59,59,.5)}}
+@media(prefers-reduced-motion:reduce){.sc,.sc .dot,.tk{animation:none}}
+.pop{position:fixed;left:14px;right:14px;bottom:96px;z-index:60;max-width:400px;margin:0 auto;padding:18px 18px 16px;border-radius:22px;background:rgba(20,8,8,.97);border:1.5px solid #ff3b3b;box-shadow:0 0 50px -8px rgba(255,59,59,.75),0 30px 60px rgba(0,0,0,.7);transform:translateY(30px);opacity:0;pointer-events:none;transition:.4s}
+.pop.on{transform:none;opacity:1;pointer-events:auto}.pop>b{display:block;white-space:nowrap;font:900 clamp(15.5px,4.5vw,19px)/1.15 Montserrat;letter-spacing:-.02em;padding-right:34px}.pop p{color:#d8bcbc;font-size:14px;margin:8px 0 14px;line-height:1.5}.pop p .tm{font-size:17px}
 .pop .btn{width:100%;max-width:none;text-align:center;margin:0}.pop button{position:absolute;right:10px;top:10px;width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.08);color:#fff;font-size:17px;cursor:pointer}
 @media(min-width:861px){.pop{left:auto;right:24px;margin:0}}
-</style><section id="intake"><div class="k">Limited daily intake</div><h2>Passed in 24 hours.<br><span class="g">Only 10 accounts a day.</span></h2>
-<div class="ik"><div class="big">10</div><div class="cap">accounts a day. That's the maximum.</div>
-<p class="tx">To guarantee we pass every account within 24 hours, our team only takes 10 accounts per day. Once today's are gone, you wait for tomorrow.</p>
-<div class="cl">TODAY'S LIST CLOSES IN</div><div class="cd"><div><b data-h>00</b><small>HOURS</small></div><div><b data-m>00</b><small>MINS</small></div><div><b data-s>00</b><small>SECS</small></div></div>
-<a class="btn" href="https://t.me/m/EtgxRSD2ODk0">Lock in today's spot →</a></div></section>
+</style>
 <section class="buyx"><div class="card" id="buy">
  <div class="k" style="text-align:center">What's included</div>
  <h2 style="margin:2px 0 10px;text-align:center">Get Fast Pass <span class="g">today.</span></h2>
  <ul class="vl"><li><svg viewBox="0 0 20 20" width="18" height="18"><circle cx="10" cy="10" r="10" fill="#2fc99a"/><path d="M5.8 10.3l2.6 2.6 5.8-5.8" fill="none" stroke="#06130e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Your Prime challenge, passed by our team</span></li><li><svg viewBox="0 0 20 20" width="18" height="18"><circle cx="10" cy="10" r="10" fill="#2fc99a"/><path d="M5.8 10.3l2.6 2.6 5.8-5.8" fill="none" stroke="#06130e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Passed in under 24 hours</span></li><li><svg viewBox="0 0 20 20" width="18" height="18"><circle cx="10" cy="10" r="10" fill="#2fc99a"/><path d="M5.8 10.3l2.6 2.6 5.8-5.8" fill="none" stroke="#06130e" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Not passed? Full refund + $500</span></li></ul>
  <div class="plus"><div class="ph">🎁 PLUS 4 FREE BONUSES</div><div class="prow"><img src="/img/bonus/b0.jpg" alt=""><span>JacobSMC Free Signals</span><em>FREE</em></div><div class="prow"><img src="/img/bonus/b1.jpg" alt=""><span>Members Only Club</span><em>FREE</em></div><div class="prow"><img src="/img/bonus/b2.jpg" alt=""><span>SMC Trading eBook</span><em>FREE</em></div><div class="prow"><img src="/img/bonus/b3.jpg" alt=""><span>50% off your next Fast Pass</span><em>FREE</em></div></div>
+ <div class="sc" id="sc"><div class="l"><span class="dot"></span><span data-l>ONLY 10 SPOTS A DAY</span></div><div class="pips" data-p></div><div class="c">Today's list closes in <span class="tm" data-t>00:00:00</span></div></div>
  <a class="btn buybtn" href="https://t.me/m/EtgxRSD2ODk0">Get Fast Pass now →</a>
  <div class="trust"><span>🛡️ 24h Pass Guarantee</span><span>💬 Real people on Telegram</span></div>
  <p class="fine" style="margin-top:8px;font-size:10.5px">Fast Pass is for Prime Funding challenges. Get yours with code RAPID, then send us your credentials on Telegram (@rapidpass). Our management services are sold separately and aren't included in Fast Pass. Terms apply.</p>
@@ -263,18 +260,25 @@ const cp=document.getElementById('cp');cp.oninput=()=>{cp.style.setProperty('--p
 </section>
 </main>
 <footer>Trading involves risk, and most retail traders lose money; past results don't guarantee future results. We're not affiliated with or endorsed by any prop firm named. Guarantees apply as set out in our <a href="/terms/" style="text-decoration:underline">Terms of Service</a>. <a href="/privacy/" style="text-decoration:underline">Privacy</a>. Shared with the clients' permission.<br>© 2026 RapidPass</footer>
-<div class="pop" id="pop" role="dialog" aria-label="Limited daily intake"><button aria-label="Close">✕</button><b>🚨 Only 10 accounts a day</b><p>We cap it so every account passes within 24 hours. Today's list closes in <i data-t>00:00:00</i>.</p><a class="btn" href="https://t.me/m/EtgxRSD2ODk0">Lock in my spot →</a></div>
+<div class="pop" id="pop" role="dialog" aria-label="Limited daily intake"><button aria-label="Close">✕</button><b data-pl>🚨 Only 10 spots a day</b><p>Today's list closes in <span class="tm" data-t>00:00:00</span></p><a class="btn" href="https://t.me/m/EtgxRSD2ODk0">Lock in my spot →</a></div>
 <script>(function(){
 /* counts down to midnight UK time, when the next day's intake opens */
 function left(){const p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).formatToParts(new Date()),g=t=>+p.find(x=>x.type===t).value;return 86400-(g('hour')*3600+g('minute')*60+g('second'))}
 const z=n=>String(n).padStart(2,'0'),all=q=>document.querySelectorAll(q);
-function tick(){const t=left(),h=z(Math.floor(t/3600)),m=z(Math.floor(t%3600/60)),s=z(t%60);all('[data-h]').forEach(e=>e.textContent=h);all('[data-m]').forEach(e=>e.textContent=m);all('[data-s]').forEach(e=>e.textContent=s);all('[data-t]').forEach(e=>e.textContent=h+':'+m+':'+s)}
+function tick(){const t=left(),h=z(Math.floor(t/3600)),m=z(Math.floor(t%3600/60)),s=z(t%60);all('[data-h]').forEach(e=>e.textContent=h);all('[data-m]').forEach(e=>e.textContent=m);all('[data-s]').forEach(e=>e.textContent=s);all('[data-t]').forEach(e=>{e.textContent=h+':'+m+':'+s;if(e.classList.contains('tm')){e.classList.remove('tk');void e.offsetWidth;e.classList.add('tk')}})}
 tick();setInterval(tick,1000);
-const pop=document.getElementById('pop'),sec=document.getElementById('intake'),buy=document.getElementById('buy');let done=false;try{done=sessionStorage.getItem('rp_pop')==='1'}catch(e){}
+/* SPOTS LEFT TODAY. Live version reads /spots.json {"date":"YYYY-MM-DD","left":N,"of":10}, set by Ako each day.
+   No number set for today = it says "ONLY 10 SPOTS A DAY", so it never shows an old or made-up count. PREVIEW shows 3 as an example. */
+const OF=10;function spots(n){const pp=document.querySelector('[data-p]');pp.innerHTML='';for(let i=0;i<OF;i++){const e=document.createElement('i');if(n==null||i>=OF-n)e.className='o';pp.appendChild(e)}
+if(n==null)return;document.querySelector('[data-l]').innerHTML='ONLY <b>'+n+' OUT OF '+OF+'</b> SPOTS LEFT';document.querySelector('[data-pl]').textContent='🚨 Only '+n+' out of '+OF+' spots left'}
+const PREVIEW=true;spots(null);
+if(PREVIEW)spots(location.search.includes('nocount')?null:3);
+else fetch('/spots.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{const d=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London'}).format(new Date());if(j.date===d&&Number.isInteger(j.left)&&j.left>0&&j.left<=OF)spots(j.left)}).catch(()=>{});
+const pop=document.getElementById('pop'),buy=document.getElementById('buy');let done=false;try{done=sessionStorage.getItem('rp_pop')==='1'}catch(e){}
 const inView=e=>{const r=e.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0};
 function close(){pop.classList.remove('on');done=true;try{sessionStorage.setItem('rp_pop','1')}catch(e){}}
 pop.querySelector('button').onclick=close;pop.querySelector('a').addEventListener('click',close);
-addEventListener('scroll',()=>{if(!done&&!pop.classList.contains('on')&&scrollY>innerHeight*1.6&&!inView(sec)&&!inView(buy)){pop.classList.add('on')}else if(pop.classList.contains('on')&&(inView(sec)||inView(buy)))close()},{passive:true});
+addEventListener('scroll',()=>{if(!done&&!pop.classList.contains('on')&&scrollY>innerHeight*1.6&&!inView(buy)){pop.classList.add('on')}else if(pop.classList.contains('on')&&inView(buy))close()},{passive:true});
 })();</script>
 <div class="sbar"><div class="in"><div class="p"><em>24H PASS GUARANTEE</em>Fast Pass</div><a class="btn" href="https://t.me/m/EtgxRSD2ODk0">Get Fast Pass →</a></div></div>
 <script>try{const sb=document.querySelector('.sbar'),pr=document.querySelector('.mq.rev')||document.querySelector('.mq')||document.querySelector('#why'),bc=document.querySelector('.buyx .card');function u(){const past=pr?pr.getBoundingClientRect().bottom<0:scrollY>700;let inb=false;if(bc){const r=bc.getBoundingClientRect();inb=r.top<innerHeight&&r.bottom>0}sb.style.transform=(past&&!inb)?'none':'translateY(110%)'}addEventListener('scroll',u,{passive:true});u()}catch(e){}</script></body></html>
