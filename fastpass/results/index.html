@@ -75,4 +75,4 @@ fetch('/trophy/').then(r=>r.text()).then(t=>{const o=t.match(/\{[^{}]*"f": "[^"]
  const T=shuf(o.filter(x=>/"g": "fp"/.test(x)).map(x=>({f:x.match(/"f": "([^"]+)"/)[1],p:(x.match(/"p": "([^"]+)"/)||[])[1]})).filter(x=>x.p));
  const C=shuf(CV.slice());const M=[];let ci=0;T.forEach((x,i)=>{M.push(x);if(i%2==1&&ci<C.length)M.push(C[ci++])});while(ci<C.length)M.push(C[ci++]);
  Q=[C[0],M[0],M[1],C[1]].concat(M);more(18)});
-</script><script>(function(){var b=document.getElementById("bk");if(!b)return;b.addEventListener("click",function(e){try{var r=document.referrer;if(r&&new URL(r).host===location.host&&history.length>1){e.preventDefault();history.back();}}catch(_){}});})();</script></body></html>
+</script><script>(function(){var b=document.getElementById("bk");if(!b)return;b.addEventListener("click",function(e){try{var r=document.referrer;if(r&&new URL(r).host===location.host&&history.length>1){e.preventDefault();history.back();}}catch(_){}});})();</script><script src="/c.js"></script></body></html>
